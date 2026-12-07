@@ -1,0 +1,233 @@
+{
+ "script": "scar_state_zoning.py",
+ "bare_vs_revegetated": {
+  "all": {
+   "0m": {
+    "OR_sc1": 9.473919273336039,
+    "OR_sc2": 7.677906601700657,
+    "bare_vs_revegetated": {
+     "OR": 0.8104255884161704,
+     "ci": [
+      0.4972237424898461,
+      1.3209136616663244
+     ],
+     "p": 0.39904322996542074,
+     "beta": -0.21019575150151182,
+     "se": 0.24924460030157394,
+     "ci_boot": [
+      0.6053861815583963,
+      1.14467632583455
+     ]
+    },
+    "boot": {
+     "n_ok": 2000,
+     "fails": 0,
+     "events": 39
+    },
+    "cases_sc1": 394,
+    "cases_sc2": 184,
+    "control_rows_sc1": 197,
+    "control_rows_sc2": 133
+   },
+   "100m": {
+    "OR_sc1": 2.539242906639767,
+    "OR_sc2": 9.517674648036891,
+    "bare_vs_revegetated": {
+     "OR": 3.7482332324920535,
+     "ci": [
+      3.1655173213386028,
+      4.438216865992955
+     ],
+     "p": 0.0,
+     "beta": 1.3212845909598199,
+     "se": 0.08620821329611121,
+     "ci_boot": [
+      2.896207725318264,
+      4.474660208390634
+     ]
+    },
+    "boot": {
+     "n_ok": 2000,
+     "fails": 0,
+     "events": 39
+    },
+    "cases_sc1": 1202,
+    "cases_sc2": 1400,
+    "control_rows_sc1": 2872,
+    "control_rows_sc2": 1094
+   },
+   "50m": {
+    "OR_sc1": 3.4964095082570132,
+    "OR_sc2": 9.09304779993514,
+    "bare_vs_revegetated": {
+     "OR": 2.6006815787628073,
+     "ci": [
+      2.139799552382645,
+      3.1608309603509683
+     ],
+     "p": 0.0,
+     "beta": 0.9557735563512646,
+     "se": 0.09952112184462036,
+     "ci_boot": [
+      2.147783919492442,
+      3.2136280499541066
+     ]
+    },
+    "boot": {
+     "n_ok": 2000,
+     "fails": 0,
+     "events": 39
+    },
+    "cases_sc1": 760,
+    "cases_sc2": 1400,
+    "control_rows_sc1": 1192,
+    "control_rows_sc2": 1094
+   }
+  },
+  "le39.5": {
+   "0m": {
+    "OR_sc1": 9.812751570889748,
+    "OR_sc2": 13.999990611499225,
+    "bare_vs_revegetated": {
+     "OR": 1.426714057760438,
+     "ci": [
+      0.7445352764876179,
+      2.733937621080748
+     ],
+     "p": 0.28417790726349446,
+     "beta": 0.3553739384302701,
+     "se": 0.33182091001033204,
+     "ci_boot": [
+      0.9137136583271201,
+      2.7116096380083894
+     ]
+    },
+    "boot": {
+     "n_ok": 2000,
+     "fails": 0,
+     "events": 33
+    },
+    "cases_sc1": 245,
+    "cases_sc2": 108,
+    "control_rows_sc1": 151,
+    "control_rows_sc2": 63
+   },
+   "100m": {
+    "OR_sc1": 3.361973582702046,
+    "OR_sc2": 15.950872592237165,
+    "bare_vs_revegetated": {
+     "OR": 4.744496707025673,
+     "ci": [
+      3.769941913707848,
+      5.9709803276088085
+     ],
+     "p": 0.0,
+     "beta": 1.5569853583700324,
+     "se": 0.11730906353742823,
+     "ci_boot": [
+      3.356977111150605,
+      6.0606059523223585
+     ]
+    },
+    "boot": {
+     "n_ok": 2000,
+     "fails": 0,
+     "events": 33
+    },
+    "cases_sc1": 635,
+    "cases_sc2": 773,
+    "control_rows_sc1": 1726,
+    "control_rows_sc2": 565
+   },
+   "50m": {
+    "OR_sc1": 4.7259527238882555,
+    "OR_sc2": 14.830906898270838,
+    "bare_vs_revegetated": {
+     "OR": 3.1381835081220997,
+     "ci": [
+      2.416579162420914,
+      4.07526303453832
+     ],
+     "p": 0.0,
+     "beta": 1.1436441319260713,
+     "se": 0.13331181685538854,
+     "ci_boot": [
+      2.477026232256221,
+      3.945491809664136
+     ]
+    },
+    "boot": {
+     "n_ok": 2000,
+     "fails": 0,
+     "events": 33
+    },
+    "cases_sc1": 420,
+    "cases_sc2": 773,
+    "control_rows_sc1": 717,
+    "control_rows_sc2": 565
+   }
+  }
+ },
+ "validation": {
+  "0m:all_equals_register": true,
+  "100m:all_equals_register": true,
+  "50m:all_equals_register": true,
+  "50m:all_bare_vs_scar_equals_register": true,
+  "0m:le39.5_equals_register": true,
+  "100m:le39.5_equals_register": true,
+  "50m:le39.5_equals_register": true,
+  "50m:le39.5_bare_vs_scar_equals_register": true
+ },
+ "class1_polygon": {
+  "all": {
+   "cases": 760,
+   "cases_inside_polygon": 203,
+   "cases_outside_polygon": 557,
+   "control_rows": 1192,
+   "control_rows_inside_polygon": 130
+  },
+  "le39.5": {
+   "cases": 420,
+   "cases_inside_polygon": 129,
+   "cases_outside_polygon": 291,
+   "control_rows": 717,
+   "control_rows_inside_polygon": 108
+  }
+ },
+ "gsa_components": {
+  "legacy_cases_outside": 1086,
+  "by_component": {
+   "disturbance_without_catalogue_scar": 431,
+   "older_scar_within_50m_polygon_not_containing_point": 390,
+   "scar_newer_than_zone_plan": 233,
+   "older_scar_polygon_contains_point": 32
+  },
+  "newer_all_scars_within_50m": 217,
+  "newer_scars_containing_point_only": 16,
+  "newer_scars_containing_point_and_within_50m": 58,
+  "newer_scars_containing_point_any": 74,
+  "newer_within_50m_not_containing_point": 159
+ },
+ "coverage_by_phase": {
+  "plan_2014_2016": {
+   "cases": 4616,
+   "cases_inside": 1587,
+   "control_rows": 18317,
+   "control_rows_inside": 2291,
+   "zones": 12
+  },
+  "plan_2021_2025": {
+   "cases": 1128,
+   "cases_inside": 694,
+   "control_rows": 4098,
+   "control_rows_inside": 956,
+   "zones": 5
+  }
+ },
+ "coverage_all": {
+  "cases": 5744,
+  "cases_inside": 2281,
+  "control_rows": 22415,
+  "control_rows_inside": 3247
+ }
+}

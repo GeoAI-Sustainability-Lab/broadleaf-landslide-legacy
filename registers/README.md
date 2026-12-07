@@ -35,6 +35,7 @@ Reference values written by the stage scripts. Files in `unrounded/` were produc
 | `rep_rows_v5_register.json` | s9_event_cutoff/rep_rows_v5.py (source layers) | no |
 | `replication_register_v1.json` | s6_replication/rep_analysis_v1.py | no |
 | `robust_register_v1.json` | s3_models/robust_v1.py | no |
+| `scar_state_zoning_v1.json` | s12_scar_state_and_zoning/scar_state_zoning.py (--all or --s12) | yes |
 | `spec_curve_v1.csv` | s3_models/robust_v1.py | no |
 | `stand_origin_class3_recent_register_v1.json` | s5_stand_origin/stand_origin_class3_recent_v1.py | yes |
 | `stand_origin_register_v1.json` | s5_stand_origin/stand_origin_v1.py | yes |
