@@ -8,7 +8,7 @@ the analysis stages, the registers with the reference values these scripts wrote
 tables.
 
 Author: Yu-Chun Hsu, Department of Forestry, National Chung Hsing University, Taichung, Taiwan
-(ORCID https://orcid.org/0000-0002-6616-6906). Citation metadata is in `CITATION.cff`. Version 1.3.0 (2026-11-24).
+(ORCID https://orcid.org/0000-0002-6616-6906). Citation metadata is in `CITATION.cff`. Version 1.4.0 (2026-12-07).
 Every version is archived on Zenodo, and the concept DOI https://doi.org/10.5281/zenodo.24031140 always resolves to the latest version.
 
 ## What the analysis does
@@ -60,6 +60,8 @@ Overlay with the landslide geologically sensitive areas (`registers/gsa_all_v1.j
 
 Replication cases flagged by stage `s11_replication_early_cases` (`registers/rep_early_cases_v1.json`): 1,159 of the 6,033 broadleaf cases of 2009-2017 have an event cutoff in an earlier calendar year than the pre-event image of their own polygon, and their canopy disturbance comes from loss segments that end before the event cutoff year in the LandTrendr fit of that pre-event year. Without them the odds ratios on all slopes under the definitions shared by the two periods are 3.83 (3.45 to 4.76) for any legacy, 5.27 (4.61 to 6.17) for inventory landslide scars and 3.03 (2.58 to 4.24) for canopy disturbance (event-level bootstrap), against 3.58, 5.03 and 2.79 with all cases.
 
+Scar state by search radius and details of the overlay (`registers/scar_state_zoning_v1.json`, stage `s12_scar_state_and_zoning`): on all slopes the odds ratio of bare against revegetated landslide scars is 0.81 (0.61 to 1.14) when both classes are determined at the point itself (search radius 0 m), 2.60 (2.15 to 3.21) with the search radius of 50 m of the main definition and 3.75 (2.90 to 4.47) with 100 m (event-level bootstrap). Of the 760 class 1 cases on all slopes, 203 lie inside an inventory polygon and 557 outside it within 50 m. Of the 1,086 legacy cases outside the sensitive areas under the definitions shared by the two periods, 233 relate to inventory scars newer than the zone plan, 217 with a newer scar within 50 m and 16 only through a newer scar polygon that contains the point.
+
 ## Repository layout
 
 ```
@@ -78,9 +80,10 @@ verify/independent_recompute.py   recomputes the main odds ratios and attributab
 ```
 pip install -r requirements.txt
 python verify/run_verify.py          # tags rebuild, models of stages s3 to s7, stage s9 without bootstrap (about 10 minutes)
-python verify/run_verify.py --all    # adds the event-level bootstrap of stage s9, the comparisons of stage s8 and stages s10 and s11 (about three hours on two cores)
+python verify/run_verify.py --all    # adds the event-level bootstrap of stage s9, the comparisons of stage s8 and stages s10, s11 and s12 (about three hours on two cores)
 python verify/run_verify.py --s10    # quick set and the all-slope overlay of stage s10 (about 15 minutes more)
 python verify/run_verify.py --s11    # quick set and the replication without the flagged cases of stage s11 (about 10 minutes more)
+python verify/run_verify.py --s12    # quick set and the scar state by search radius and the overlay details of stage s12 (about 6 minutes more)
 ```
 
 Each check prints PASS or FAIL, the number of compared values and the largest relative difference. Values must agree within
@@ -146,6 +149,7 @@ stage scripts.
 
 ## Versions
 
+- 1.4.0 (2026-12-07): stage `s12_scar_state_and_zoning` (bare against revegetated landslide scars with search radii of 0, 50 and 100 m, class 1 cases inside and outside the inventory polygons and two details of the overlay with the landslide geologically sensitive areas on all slopes, register `scar_state_zoning_v1.json`, runner option `--s12`), and the published reference of the canopy height maps (Brandt et al., 2026).
 - 1.3.0 (2026-11-24): stage `s11_replication_early_cases` (the replication period without the broadleaf cases whose event cutoff falls in an earlier calendar year than the pre-event image of their own polygon, register `rep_early_cases_v1.json`, runner option `--s11`).
 - 1.2.0 (2026-11-23): stage `s10_all_slope_overlay` (the overlay with the landslide geologically sensitive areas on all slopes, register `gsa_all_v1.json`, runner option `--s10`), the checksum of the research draft that states H1 to H5 in `registers/analysis_plan_checksums.json` (five documents), and in this documentation the stand-origin field, the two forest type maps of the fourth national forest resource inventory and the canopy height maps of version 2.
 - 1.1.0 (2026-11-13): stage `s9_event_cutoff` (one cutoff date per event for cases and controls, event-level bootstrap),
@@ -177,5 +181,5 @@ Kennedy, R.E., Yang, Z., Cohen, W.B., 2010. Detecting trends in forest disturban
 series: 1. LandTrendr - Temporal segmentation algorithms. Remote Sensing of Environment 114, 2897-2910.
 https://doi.org/10.1016/j.rse.2010.07.008
 
-Brandt, J., Yi, S., Tolan, J., et al., 2026. CHMv2: Improvements in Global Canopy Height Mapping using DINOv3. arXiv preprint
-2603.06382. https://doi.org/10.48550/arXiv.2603.06382
+Brandt, J., Yi, S., Tolan, J., et al., 2026. CHMv2: Improvements in Global Canopy Height Mapping using DINOv3. Scientific Data
+13, 1613. https://doi.org/10.1038/s41597-026-07882-0
