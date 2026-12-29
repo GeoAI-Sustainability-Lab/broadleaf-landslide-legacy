@@ -1,0 +1,15 @@
+file,rows,columns,bytes,sha256,content
+events.csv,139,8,17387,77f362ad13f233baf4bb81687091f21363e4d31c20b22497249c65a32cf59dff,"Events, their cutoff dates and the number of points in broadleaf forest"
+points_2018_2025.csv.gz,40559,49,2722674,7ca08b9e6780575b425232be4d543fdd88b4ac2ef855eefc8467af3cf01a0ee3,"Points of the events of 2018-2025, all forest types. One row per point and event. A random point has one row for every event whose affected area contains it"
+points_2009_2017.csv.gz,76553,27,3534548,85972c2559f988462ba82c45a38e2314daac554f0267142d01612e57a13ad4f8,Points of the events of 2009-2017 in broadleaf forest. One row per point and event
+inventory_scars_within_100m.csv.gz,18342,9,228905,59d29eaaf0fb8eb8cb3045ef112f31e5c1b2083aadb582e48a7b4b7031aff374,"Landslide polygons of the event-based inventories of 2004-2025 within 100 m of the points of 2018-2025, including the polygon of the landslide itself"
+annual_map_bare_ground_within_50m.csv.gz,25465,7,326622,5d0df953189936f3c647568168f7942cb1290a8b8263ed921de289b2337f755c,Bare ground of the annual landslide maps of 2017-2024 within 50 m of the points of 2018-2025
+landtrendr_segments.csv.gz,79231,7,865539,fc5aae0a643d1e370ed8836b015c4fc05203b4eb616fb56041288bc008001678,Segments of the LandTrendr fit of the yearly Landsat NBR (April-October median) at the points of 2018-2025. The series of a point starts in 1988 and ends in the year before the cutoff year
+nbr_after_failure.csv,687,30,155948,35a2de3d230736048192b5adbc2f469e91bc4de5228db903e6e8c8ff0a9486d7,"Fitted NBR before and after the last failure, points of 2018-2025 in broadleaf forest inside a landslide polygon of the inventory"
+ndvi_before_event.csv,13409,4,400330,a448fecdb391ded7bdee606aa652373ea82641ec6776ad24c464d8af6c23024f,Sentinel-2 NDVI at the points of nine events on their cutoff dates (14 February 2024 and 25 March 2025)
+landsat_nbr_four_slopes.csv,1490,7,121234,4ffbdb016e73c9e4b3896deb918f5c0c86ecea1b34eb01ec9beb4808bc70b698,"Landsat NBR of four landslides and the surrounding forest, one row per scene of April-October, 1988-2025"
+landslide_geometry_2018_2025.csv,5744,12,337035,ff25e2c77479f10430c262e1a1fa7f7cbddc913ffec18cac503ceca0238dbbff,Measurements of the landslide polygons of 2018-2025 in broadleaf forest
+landslide_geometry_2009_2017.csv,6033,8,191456,236b2bf7b3c0de1111bc3aedaae553f43c52f82c2f99cb89ad80f22f17b80938,"Measurements of the landslide polygons of 2009-2017 in broadleaf forest, earlier failed ground from the inventory only"
+statutory_zones.csv,18,4,838,d609e819858ca9468a35afee0644252ebb821818555a70eb06ba44f9f59d6a12,Landslide geologically sensitive areas and the dates of their announcement
+canopy_loss_threshold.csv,9,6,430,9c68d78bffefab7ee9e7a9e96f45f1080da174c304bab9a51108d7181d2c87bb,"Calibration of the smallest fall of the NBR that counts as canopy loss, 0.10 was chosen (largest Youden index)"
+canopy_loss_recall_by_slope.csv,5,3,111,e04aa5b7e7806282d1a6617cef919555627f3b829436d77b8112fe32f6682e6c,"Recall of the canopy loss by slope, validation half, threshold of 0.10"

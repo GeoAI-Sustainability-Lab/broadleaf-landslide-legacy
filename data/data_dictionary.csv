@@ -1,0 +1,182 @@
+file,column,description
+events.csv,event_id,"E01-E39: events of 2018-2025, F001-F100: events of 2009-2017, in the order of the cutoff dates"
+events.csv,period,Period of the event
+events.csv,year,Year of the landslide inventory
+events.csv,event_name,Name of the event in the inventory
+events.csv,event_name_en,English translation. Events that the inventory records together are separated by semicolons
+events.csv,cutoff_date,Earliest date of the image before the event among all landslide polygons of the event
+events.csv,broadleaf_landslides,Landslides in broadleaf forest
+events.csv,broadleaf_random_points,Random points in broadleaf forest inside the affected area of the event
+points_2018_2025.csv.gz,point_id,"Identifier of the point. Landslides: L, year of the inventory and number of the record in the inventory of that year. Random points: P (2018-2025) or Q (2009-2017) and a number."
+points_2018_2025.csv.gz,event_id,"Event, see events.csv"
+points_2018_2025.csv.gz,landslide,"1 = landslide of the event (centroid of the polygon), 0 = random point inside the affected area of the event"
+points_2018_2025.csv.gz,forest_type,"Forest type of the fourth national forest resource inventory: broadleaf, conifer, mixed conifer-broadleaf, bamboo, mixed bamboo-broadleaf, unstocked"
+points_2018_2025.csv.gz,x,"Easting, TWD97 / TM2 zone 121 (EPSG:3826), m"
+points_2018_2025.csv.gz,y,"Northing, TWD97 / TM2 zone 121 (EPSG:3826), m"
+points_2018_2025.csv.gz,county,County or city that contains the point
+points_2018_2025.csv.gz,elevation_m,"Elevation, 20 m digital elevation model, m"
+points_2018_2025.csv.gz,slope_deg,"Slope (Zevenbergen and Thorne), degrees"
+points_2018_2025.csv.gz,aspect_east,"Eastward component of the downslope direction (1 = faces east, -1 = faces west)"
+points_2018_2025.csv.gz,aspect_south,"Southward component of the downslope direction (1 = faces south, -1 = faces north)"
+points_2018_2025.csv.gz,plan_curvature,"Plan curvature, 1/m"
+points_2018_2025.csv.gz,profile_curvature,"Profile curvature, 1/m"
+points_2018_2025.csv.gz,distance_road_m,"Distance to the nearest national or provincial road, m"
+points_2018_2025.csv.gz,distance_river_m,"Distance to the nearest river polygon, m"
+points_2018_2025.csv.gz,rain_max24h_mm,"Largest 24 h rainfall of the event, GPM IMERG V07, mm"
+points_2018_2025.csv.gz,rain_total_mm,"Total rainfall of the event, GPM IMERG V07, mm"
+points_2018_2025.csv.gz,cutoff_date,Cutoff date of the event. Only records up to this date describe the history of the point
+points_2018_2025.csv.gz,own_pre_event_image,Landslides: date of the image before the event in the record of the polygon
+points_2018_2025.csv.gz,scar_inside,1 = inside a landslide polygon of the inventory whose image after the failure is not later than the cutoff date (the polygon of the landslide itself does not count)
+points_2018_2025.csv.gz,scar_50m,1 = inside such a polygon or within 50 m of it
+points_2018_2025.csv.gz,scar_100m,1 = inside such a polygon or within 100 m of it
+points_2018_2025.csv.gz,scar_inside_years,"Years from the image after the last failure to the cutoff date, polygons that contain the point"
+points_2018_2025.csv.gz,scar_50m_years,"The same, polygons within 50 m"
+points_2018_2025.csv.gz,scar_inside_last,"Date of the image after the last failure, polygons that contain the point"
+points_2018_2025.csv.gz,scar_inside_first,"Date of the image after the first failure, polygons that contain the point"
+points_2018_2025.csv.gz,scar_50m_last,"Date of the image after the last failure, polygons within 50 m"
+points_2018_2025.csv.gz,scar_50m_first,"Date of the image after the first failure, polygons within 50 m"
+points_2018_2025.csv.gz,bare_inside,"1 = inside bare ground of the annual landslide map of the cutoff year or the year before, image not later than the cutoff date"
+points_2018_2025.csv.gz,bare_50m,1 = inside such bare ground or within 50 m of it
+points_2018_2025.csv.gz,bare_any_year,1 = inside bare ground of any annual landslide map since 2017 with an image not later than the cutoff date
+points_2018_2025.csv.gz,canopy_loss,"1 = the fitted Landsat series shows a fall of the NBR of 0.10 or more within three years, completed before the cutoff year"
+points_2018_2025.csv.gz,canopy_loss_year,Last year of the most recent of these losses
+points_2018_2025.csv.gz,canopy_loss_nbr,Fall of the NBR in the most recent of these losses
+points_2018_2025.csv.gz,canopy_loss_years,Cutoff year minus canopy_loss_year
+points_2018_2025.csv.gz,canopy_recovery_ratio,Share of the loss that the fitted series had regained in the year before the cutoff year
+points_2018_2025.csv.gz,site_class,"Site class before the event: 0 no recorded disturbance, 1 revegetated scar (scar_50m), 2 bare scar (bare_50m), 3 canopy disturbance (canopy_loss outside classes 1 and 2)"
+points_2018_2025.csv.gz,site_class_own_cutoff,The same with own_pre_event_image as the cutoff date of the landslides
+points_2018_2025.csv.gz,terrain_quintile,"Quintile of the landslide susceptibility predicted from terrain (5 = highest), limits from the random points of all forest types, five-fold cross-validation with blocks of 20 km"
+points_2018_2025.csv.gz,terrain_rain_quintile,"Quintile of the landslide susceptibility predicted from terrain and event rainfall, as terrain_quintile"
+points_2018_2025.csv.gz,canopy_height_m,"Canopy height, global canopy height maps, m (broadleaf forest and bamboo)"
+points_2018_2025.csv.gz,canopy_height_date,Date of the image behind the canopy height
+points_2018_2025.csv.gz,stand_origin,Origin of the stand in the forest type map (broadleaf forest and bamboo)
+points_2018_2025.csv.gz,landslide_area_ha,"Landslides in broadleaf forest: area of the polygon, ha. Landslides in bamboo forest: area given in the inventory, ha. Empty for the other forest types"
+points_2018_2025.csv.gz,centroid_in_polygon,Landslides in broadleaf forest: 1 = the centroid lies inside the polygon
+points_2018_2025.csv.gz,delineated_twice,1 = landslide polygon that shares more than half of its area with a larger polygon of the same event
+points_2018_2025.csv.gz,inside_same_event,1 = random point in broadleaf forest inside a landslide polygon of the same event
+points_2018_2025.csv.gz,statutory_area,1 = inside a landslide geologically sensitive area (layer of 2026)
+points_2018_2025.csv.gz,statutory_zone,Code of the sensitive area that contains the point. Outside: code of the area of the nearest point that lies inside one
+points_2009_2017.csv.gz,point_id,"Identifier of the point. Landslides: L, year of the inventory and number of the record in the inventory of that year. Random points: P (2018-2025) or Q (2009-2017) and a number."
+points_2009_2017.csv.gz,event_id,"Event, see events.csv"
+points_2009_2017.csv.gz,landslide,"1 = landslide of the event (centroid of the polygon), 0 = random point inside the affected area of the event"
+points_2009_2017.csv.gz,x,"Easting, TWD97 / TM2 zone 121 (EPSG:3826), m"
+points_2009_2017.csv.gz,y,"Northing, TWD97 / TM2 zone 121 (EPSG:3826), m"
+points_2009_2017.csv.gz,county,County or city that contains the point
+points_2009_2017.csv.gz,elevation_m,"Elevation, 20 m digital elevation model, m"
+points_2009_2017.csv.gz,slope_deg,"Slope (Zevenbergen and Thorne), degrees"
+points_2009_2017.csv.gz,aspect_east,"Eastward component of the downslope direction (1 = faces east, -1 = faces west)"
+points_2009_2017.csv.gz,aspect_south,"Southward component of the downslope direction (1 = faces south, -1 = faces north)"
+points_2009_2017.csv.gz,plan_curvature,"Plan curvature, 1/m"
+points_2009_2017.csv.gz,profile_curvature,"Profile curvature, 1/m"
+points_2009_2017.csv.gz,cutoff_date,Cutoff date of the event. Only records up to this date describe the history of the point
+points_2009_2017.csv.gz,own_pre_event_image,Landslides: date of the image before the event in the record of the polygon
+points_2009_2017.csv.gz,scar_inside,1 = inside a landslide polygon of the inventory whose image after the failure is not later than the cutoff date (the polygon of the landslide itself does not count)
+points_2009_2017.csv.gz,scar_50m,1 = inside such a polygon or within 50 m of it
+points_2009_2017.csv.gz,scar_50m_years,"The same, polygons within 50 m"
+points_2009_2017.csv.gz,scar_50m_last,"Date of the image after the last failure, polygons within 50 m"
+points_2009_2017.csv.gz,canopy_loss,"1 = the fitted Landsat series shows a fall of the NBR of 0.10 or more within three years, completed before the cutoff year"
+points_2009_2017.csv.gz,canopy_loss_year,Last year of the most recent of these losses
+points_2009_2017.csv.gz,canopy_loss_nbr,Fall of the NBR in the most recent of these losses
+points_2009_2017.csv.gz,canopy_loss_years,Cutoff year minus canopy_loss_year
+points_2009_2017.csv.gz,canopy_recovery_ratio,Share of the loss that the fitted series had regained in the year before the cutoff year
+points_2009_2017.csv.gz,terrain_quintile,"Quintile of the landslide susceptibility predicted from terrain (5 = highest), limits from the random points of all forest types, five-fold cross-validation with blocks of 20 km"
+points_2009_2017.csv.gz,statutory_area,1 = inside a landslide geologically sensitive area (layer of 2026)
+points_2009_2017.csv.gz,statutory_zone,Code of the sensitive area that contains the point. Outside: code of the area of the nearest point that lies inside one
+points_2009_2017.csv.gz,landslide_area_ha,"Landslides: area of the polygon, ha"
+inventory_scars_within_100m.csv.gz,point_id,Point
+inventory_scars_within_100m.csv.gz,inventory_year,Year of the inventory
+inventory_scars_within_100m.csv.gz,record,"Number of the record in the inventory of that year, from 0"
+inventory_scars_within_100m.csv.gz,event_name,Name of the event in the inventory
+inventory_scars_within_100m.csv.gz,distance_m,"Distance from the point to the polygon, m (0 inside)"
+inventory_scars_within_100m.csv.gz,inside,1 = the point lies inside the polygon
+inventory_scars_within_100m.csv.gz,area_ha,"Area of the polygon, ha"
+inventory_scars_within_100m.csv.gz,pre_event_image,Date of the image before the event (earliest date of the record)
+inventory_scars_within_100m.csv.gz,post_event_image,Date of the image after the event (latest date of the record)
+annual_map_bare_ground_within_50m.csv.gz,point_id,Point
+annual_map_bare_ground_within_50m.csv.gz,map_year,Year of the map
+annual_map_bare_ground_within_50m.csv.gz,record,"Number of the record in the map of that year, from 0"
+annual_map_bare_ground_within_50m.csv.gz,image_date,Date of the image
+annual_map_bare_ground_within_50m.csv.gz,distance_m,"Distance from the point to the polygon, m"
+annual_map_bare_ground_within_50m.csv.gz,inside,1 = the point lies inside the polygon
+annual_map_bare_ground_within_50m.csv.gz,area_ha,"Area of the polygon, ha"
+landtrendr_segments.csv.gz,point_id,Point
+landtrendr_segments.csv.gz,cutoff_year,Year of the cutoff date
+landtrendr_segments.csv.gz,start_year,First year of the segment
+landtrendr_segments.csv.gz,end_year,Last year of the segment
+landtrendr_segments.csv.gz,start_nbr,Fitted NBR in the first year
+landtrendr_segments.csv.gz,end_nbr,Fitted NBR in the last year
+landtrendr_segments.csv.gz,rmse_nbr,Root mean square error of the fit
+nbr_after_failure.csv,point_id,Point
+nbr_after_failure.csv,event_id,Event
+nbr_after_failure.csv,landslide,"1 = landslide of the event, 0 = random point"
+nbr_after_failure.csv,site_class,Site class before the event
+nbr_after_failure.csv,failure_year,Year of the inventory of the last failure
+nbr_after_failure.csv,nbr_before_failure,Fitted NBR in the year before the failure
+nbr_after_failure.csv,nbr_before_event,Fitted NBR in the year before the cutoff year
+nbr_after_failure.csv,nbr_m5,Fitted NBR 5 years before the failure
+nbr_after_failure.csv,nbr_m4,Fitted NBR 4 years before the failure
+nbr_after_failure.csv,nbr_m3,Fitted NBR 3 years before the failure
+nbr_after_failure.csv,nbr_m2,Fitted NBR 2 years before the failure
+nbr_after_failure.csv,nbr_m1,Fitted NBR 1 year before the failure
+nbr_after_failure.csv,nbr_p0,Fitted NBR in the year of the failure
+nbr_after_failure.csv,nbr_p1,Fitted NBR 1 year after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p2,Fitted NBR 2 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p3,Fitted NBR 3 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p4,Fitted NBR 4 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p5,Fitted NBR 5 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p6,Fitted NBR 6 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p7,Fitted NBR 7 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p8,Fitted NBR 8 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p9,Fitted NBR 9 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p10,Fitted NBR 10 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p11,Fitted NBR 11 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p12,Fitted NBR 12 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p13,Fitted NBR 13 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p14,Fitted NBR 14 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p15,Fitted NBR 15 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p16,Fitted NBR 16 years after the failure (empty from the cutoff year)
+nbr_after_failure.csv,nbr_p17,Fitted NBR 17 years after the failure (empty from the cutoff year)
+ndvi_before_event.csv,point_id,Point
+ndvi_before_event.csv,image_date,Date of the image
+ndvi_before_event.csv,ndvi,"NDVI, 10 m pixel"
+ndvi_before_event.csv,scene_classification,"Scene classification of the Level-2A product (4 vegetation, 5 not vegetated, 6 water, 7 unclassified; 3, 8, 9 and 10 shadow and cloud)"
+landsat_nbr_four_slopes.csv,point_id,Landslide
+landsat_nbr_four_slopes.csv,image_date,Date of the scene
+landsat_nbr_four_slopes.csv,image_id,Identifier of the scene
+landsat_nbr_four_slopes.csv,nbr_new_landslide,Median NBR of the clear pixels in the landslide polygon
+landsat_nbr_four_slopes.csv,nbr_on_earlier_failed_ground,"The same, part of the polygon on ground that had failed or was bare before"
+landsat_nbr_four_slopes.csv,nbr_on_new_ground,"The same, remaining part of the polygon"
+landsat_nbr_four_slopes.csv,nbr_surrounding_forest,"The same, forest within 400 m, at least 45 m from any landslide polygon"
+landslide_geometry_2018_2025.csv,point_id,Landslide
+landslide_geometry_2018_2025.csv,area_m2,"Area of the polygon, m2"
+landslide_geometry_2018_2025.csv,overlap_inventory_scars_m2,"Area on landslide polygons of the inventory dated before the cutoff date, m2"
+landslide_geometry_2018_2025.csv,distance_inventory_scar_m,"Distance to these polygons, m (empty beyond 50 m)"
+landslide_geometry_2018_2025.csv,overlap_bare_ground_m2,"Area on bare ground of the annual maps of the cutoff year and the year before, m2"
+landslide_geometry_2018_2025.csv,distance_bare_ground_m,"Distance to this bare ground, m (empty beyond 50 m)"
+landslide_geometry_2018_2025.csv,overlap_any_m2,"Area on either of them, m2"
+landslide_geometry_2018_2025.csv,overlap_bare_ground_any_year_share,Largest share of the polygon that was bare ground in one annual map since 2017 with an image not later than the cutoff date
+landslide_geometry_2018_2025.csv,overlap_share,Landslides on revegetated and bare scars: share of the polygon on earlier failed ground (overlap_any_m2 / area_m2)
+landslide_geometry_2018_2025.csv,new_ground_height_difference_m,"Mean elevation of the new ground minus mean elevation of the overlapping ground, m"
+landslide_geometry_2018_2025.csv,new_ground_distance_m,"Distance between the centroids of the overlapping and the new ground, m. Without overlap: distance from the nearest earlier ground to the centroid of the landslide"
+landslide_geometry_2018_2025.csv,new_ground_angle_deg,"Angle between the downslope direction and the line to the new ground, degrees (0 = downslope, 180 = upslope)"
+landslide_geometry_2009_2017.csv,point_id,Landslide
+landslide_geometry_2009_2017.csv,area_m2,"Area of the polygon, m2"
+landslide_geometry_2009_2017.csv,overlap_inventory_scars_m2,"Area on landslide polygons of the inventory dated before the cutoff date, m2"
+landslide_geometry_2009_2017.csv,distance_inventory_scar_m,"Distance to these polygons, m (empty beyond 50 m)"
+landslide_geometry_2009_2017.csv,overlap_share,Landslides on or within 50 m of these polygons: share of the polygon on earlier failed ground
+landslide_geometry_2009_2017.csv,new_ground_height_difference_m,As in the table of 2018-2025
+landslide_geometry_2009_2017.csv,new_ground_distance_m,As in the table of 2018-2025
+landslide_geometry_2009_2017.csv,new_ground_angle_deg,As in the table of 2018-2025
+statutory_zones.csv,statutory_zone,Code of the area
+statutory_zones.csv,area_name,Name of the area
+statutory_zones.csv,counties,Counties and cities of the area
+statutory_zones.csv,announcement_date,Date of the announcement or of the last change
+canopy_loss_threshold.csv,loss_threshold_nbr,Smallest fall of the NBR
+canopy_loss_threshold.csv,recall_calibration,"Share of the points inside earlier landslide polygons with a loss within one year of the failure, calibration half"
+canopy_loss_threshold.csv,false_alarm_calibration,"Share of the points without earlier landslides or bare ground within 100 m with a loss (upper limit of the false alarms), calibration half"
+canopy_loss_threshold.csv,youden_calibration,"Youden index, calibration half"
+canopy_loss_threshold.csv,recall_validation,"As recall_calibration, validation half"
+canopy_loss_threshold.csv,false_alarm_validation,"As false_alarm_calibration, validation half"
+canopy_loss_recall_by_slope.csv,slope_band_deg,"Slope, degrees"
+canopy_loss_recall_by_slope.csv,n,Points inside earlier landslide polygons
+canopy_loss_recall_by_slope.csv,recall_validation,Share of these points with a loss within one year of the failure

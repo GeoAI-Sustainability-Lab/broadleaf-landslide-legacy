@@ -1,0 +1,140 @@
+event_id,period,year,event_name,event_name_en,cutoff_date,broadleaf_landslides,broadleaf_random_points
+E01,2018-2025,2018,0613暨0619豪雨暨瑪莉亞颱風,Heavy rain of 13 June; heavy rain of 19 June; Typhoon Maria,2018-03-12,9,99
+E02,2018-2025,2018,0823熱帶低壓,Tropical depression of 23 August,2018-05-31,23,296
+E03,2018-2025,2018,瑪莉亞颱風,Typhoon Maria,2018-07-10,1,12
+E04,2018-2025,2018,0909熱帶低壓,Tropical depression of 9 September,2018-09-03,1,4
+E05,2018-2025,2018,0909熱帶低壓暨山竹颱風,Tropical depression of 9 September; Typhoon Mangkhut,2018-09-03,8,111
+E06,2018-2025,2019,利奇馬颱風、0815豪雨、白鹿颱風,Typhoon Lekima; heavy rain of 15 August; Typhoon Bailu,2019-02-08,10,119
+E07,2018-2025,2019,0428豪雨,Heavy rain of 28 April,2019-03-27,4,49
+E08,2018-2025,2019,0518及0611豪雨,Heavy rain of 18 May; heavy rain of 11 June,2019-04-11,26,278
+E09,2018-2025,2019,利奇馬颱風,Typhoon Lekima,2019-06-20,7,90
+E10,2018-2025,2019,白鹿颱風,Typhoon Bailu,2019-06-20,17,211
+E11,2018-2025,2019,丹娜絲颱風,Typhoon Danas,2019-07-15,2,31
+E12,2018-2025,2020,0521暨0528豪雨,Heavy rain of 21 May; heavy rain of 28 May,2020-02-21,9,151
+E13,2018-2025,2021,0621豪雨,Heavy rain of 21 June,2021-05-15,5,72
+E14,2018-2025,2021,彩雲颱風,Typhoon Choi-wan,2021-05-15,10,126
+E15,2018-2025,2021,0731豪雨暨盧碧颱風,Heavy rain of 31 July; Typhoon Lupit,2021-05-15,167,1228
+E16,2018-2025,2021,璨樹颱風,Typhoon Chanthu,2021-07-09,1,27
+E17,2018-2025,2021,烟花颱風,Typhoon In-fa,2021-07-09,5,99
+E18,2018-2025,2021,圓規颱風暨1013豪雨,Typhoon Kompasu; heavy rain of 13 October,2021-07-09,29,389
+E19,2018-2025,2022,軒嵐諾暨梅花颱風,Typhoon Hinnamnor; Typhoon Muifa,2022-07-24,6,83
+E20,2018-2025,2022,1007豪雨、尼莎颱風暨1022豪雨,Heavy rain of 7 October; Typhoon Nesat; heavy rain of 22 October,2022-10-02,36,374
+E21,2018-2025,2022,1030豪雨,Heavy rain of 30 October,2022-10-27,3,42
+E22,2018-2025,2023,杜蘇芮颱風,Typhoon Doksuri,2023-02-12,167,1144
+E23,2018-2025,2023,卡努颱風,Typhoon Khanun,2023-03-16,794,734
+E24,2018-2025,2023,海葵颱風,Typhoon Haikui,2023-07-04,354,2092
+E25,2018-2025,2023,小犬颱風,Typhoon Koinu,2023-09-14,20,223
+E26,2018-2025,2024,0629豪雨,Heavy rain of 29 June,2024-02-14,122,560
+E27,2018-2025,2024,山陀兒颱風,Typhoon Krathon,2024-02-14,511,1745
+E28,2018-2025,2024,康芮颱風,Typhoon Kong-rey,2024-02-14,622,2053
+E29,2018-2025,2024,凱米颱風,Typhoon Gaemi,2024-02-14,1243,4002
+E30,2018-2025,2024,1023豪雨,Heavy rain of 23 October,2024-08-02,5,32
+E31,2018-2025,2024,1112豪雨,Heavy rain of 12 November,2024-10-16,2,18
+E32,2018-2025,2024,天兔颱風,Typhoon Usagi,2024-10-19,2,26
+E33,2018-2025,2025,1020豪雨,Heavy rain of 20 October,2025-03-25,5,64
+E34,2018-2025,2025,鳳凰颱風,Typhoon Fung-wong,2025-03-25,14,107
+E35,2018-2025,2025,0613豪雨,Heavy rain of 13 June,2025-03-25,17,236
+E36,2018-2025,2025,樺加沙颱風,Typhoon Ragasa,2025-03-25,466,1751
+E37,2018-2025,2025,0728豪雨,Heavy rain of 28 July,2025-03-25,916,2466
+E38,2018-2025,2025,楊柳颱風,Typhoon Podul,2025-04-14,40,531
+E39,2018-2025,2025,丹娜絲颱風、薇帕颱風、0721豪雨,Typhoon Danas; Typhoon Wipha; heavy rain of 21 July,2025-04-14,65,740
+F001,2009-2017,2009,莫拉克颱風、芭瑪颱風、1011豪雨,Typhoon Morakot; Typhoon Parma; heavy rain of 11 October,2008-11-15,2763,10922
+F002,2009-2017,2009,莫拉克颱風,Typhoon Morakot,2009-01-16,179,2848
+F003,2009-2017,2009,芭瑪颱風、1011豪雨,Typhoon Parma; heavy rain of 11 October,2009-08-27,33,1564
+F004,2009-2017,2010,0726豪雨,Heavy rain of 26 July,2009-11-06,4,210
+F005,2009-2017,2010,0726豪雨、南修-萊羅克颱風、莫蘭蒂颱風、凡那比颱風,Heavy rain of 26 July; Typhoon Namtheun-Lionrock; Typhoon Meranti; Typhoon Fanapi,2010-01-09,4,180
+F006,2009-2017,2010,0726豪雨、南修-萊羅克颱風、莫蘭蒂颱風、凡那比颱風、0924豪雨、1016豪雨、1017豪雨_梅姬颱風,Heavy rain of 26 July; Typhoon Namtheun-Lionrock; Typhoon Meranti; Typhoon Fanapi; heavy rain of 24 September; heavy rain of 16 October; heavy rain of 17 October; Typhoon Megi,2010-01-18,3,127
+F007,2009-2017,2010,0726豪雨、南修-萊羅克颱風、莫蘭蒂颱風、凡那比颱風、0924豪雨,Heavy rain of 26 July; Typhoon Namtheun-Lionrock; Typhoon Meranti; Typhoon Fanapi; heavy rain of 24 September,2010-03-11,0,40
+F008,2009-2017,2010,0726豪雨、南修-萊羅克颱風、莫蘭蒂颱風,Heavy rain of 26 July; Typhoon Namtheun-Lionrock; Typhoon Meranti,2010-05-10,2,33
+F009,2009-2017,2010,南修-萊羅克颱風、莫蘭蒂颱風、凡那比颱風、0924豪雨,Typhoon Namtheun-Lionrock; Typhoon Meranti; Typhoon Fanapi; heavy rain of 24 September,2010-08-01,1,77
+F010,2009-2017,2010,南修-萊羅克颱風、莫蘭蒂颱風、凡那比颱風、0924豪雨、1016豪雨、1017豪雨_梅姬颱風,Typhoon Namtheun-Lionrock; Typhoon Meranti; Typhoon Fanapi; heavy rain of 24 September; heavy rain of 16 October; heavy rain of 17 October; Typhoon Megi,2010-08-01,9,480
+F011,2009-2017,2010,南修-萊羅克颱風、莫蘭蒂颱風、凡那比颱風,Typhoon Namtheun-Lionrock; Typhoon Meranti; Typhoon Fanapi,2010-08-02,5,131
+F012,2009-2017,2010,南修-萊羅克颱風,Typhoon Namtheun-Lionrock,2010-08-28,1,23
+F013,2009-2017,2010,莫蘭蒂颱風、凡那比颱風、0924豪雨、1016豪雨、1017豪雨_梅姬颱風,Typhoon Meranti; Typhoon Fanapi; heavy rain of 24 September; heavy rain of 16 October; heavy rain of 17 October; Typhoon Megi,2010-09-08,1,8
+F014,2009-2017,2010,凡那比颱風,Typhoon Fanapi,2010-09-11,4,90
+F015,2009-2017,2010,凡那比颱風、0924豪雨,Typhoon Fanapi; heavy rain of 24 September,2010-09-11,2,65
+F016,2009-2017,2010,凡那比颱風、0924豪雨、1016豪雨、1017豪雨_梅姬颱風,Typhoon Fanapi; heavy rain of 24 September; heavy rain of 16 October; heavy rain of 17 October; Typhoon Megi,2010-09-11,7,270
+F017,2009-2017,2010,0924豪雨、1016豪雨、1017豪雨_梅姬颱風,Heavy rain of 24 September; heavy rain of 16 October; heavy rain of 17 October; Typhoon Megi,2010-09-21,3,150
+F018,2009-2017,2010,1016豪雨、1017豪雨_梅姬颱風,Heavy rain of 16 October; heavy rain of 17 October; Typhoon Megi,2010-09-28,8,168
+F019,2009-2017,2011,0719豪雨、南瑪都颱風、1001豪雨、1117豪雨,Heavy rain of 19 July; Typhoon Nanmadol; heavy rain of 1 October; heavy rain of 17 November,2010-10-03,29,1177
+F020,2009-2017,2011,0719豪雨、南瑪都颱風、1001豪雨,Heavy rain of 19 July; Typhoon Nanmadol; heavy rain of 1 October,2010-12-31,4,288
+F021,2009-2017,2011,0719豪雨、南瑪都颱風,Heavy rain of 19 July; Typhoon Nanmadol,2011-02-07,5,181
+F022,2009-2017,2011,0719豪雨,Heavy rain of 19 July,2011-07-16,0,32
+F023,2009-2017,2011,南瑪都颱風,Typhoon Nanmadol,2011-08-17,1,100
+F024,2009-2017,2011,南瑪都颱風、1001豪雨,Typhoon Nanmadol; heavy rain of 1 October,2011-08-17,3,102
+F025,2009-2017,2011,南瑪都颱風、1001豪雨、1117豪雨,Typhoon Nanmadol; heavy rain of 1 October; heavy rain of 17 November,2011-08-17,8,378
+F026,2009-2017,2011,1001豪雨,Heavy rain of 1 October,2011-09-03,1,124
+F027,2009-2017,2011,1001豪雨、1117豪雨,Heavy rain of 1 October; heavy rain of 17 November,2011-09-03,19,756
+F028,2009-2017,2011,1117豪雨,Heavy rain of 17 November,2011-10-04,33,960
+F029,2009-2017,2012,0512豪雨、0520豪雨、0610豪雨、泰利颱風,Heavy rain of 12 May; heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim,2012-01-17,16,544
+F030,2009-2017,2012,0512豪雨,Heavy rain of 12 May,2012-02-05,6,455
+F031,2009-2017,2012,0512豪雨、0520豪雨、0610豪雨、泰利颱風、蘇拉颱風,Heavy rain of 12 May; heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola,2012-03-26,1,60
+F032,2009-2017,2012,0512豪雨、0520豪雨、0610豪雨、泰利颱風、蘇拉颱風、天秤颱風,Heavy rain of 12 May; heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin,2012-04-30,3,136
+F033,2009-2017,2012,0512豪雨、0520豪雨、0610豪雨、泰利颱風、蘇拉颱風、天秤颱風、0915豪雨,Heavy rain of 12 May; heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin; heavy rain of 15 September,2012-05-07,0,29
+F034,2009-2017,2012,0512豪雨、0520豪雨、0610豪雨、泰利颱風、蘇拉颱風、天秤颱風、0915豪雨、杰拉華颱風,Heavy rain of 12 May; heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin; heavy rain of 15 September; Typhoon Jelawat,2012-05-07,1,24
+F035,2009-2017,2012,0520豪雨,Heavy rain of 20 May,2012-05-13,9,265
+F036,2009-2017,2012,0520豪雨、0610豪雨、泰利颱風,Heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim,2012-05-13,48,1565
+F037,2009-2017,2012,0520豪雨、0610豪雨、泰利颱風、蘇拉颱風,Heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola,2012-05-13,7,213
+F038,2009-2017,2012,0520豪雨、0610豪雨、泰利颱風、蘇拉颱風、天秤颱風,Heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin,2012-05-13,4,165
+F039,2009-2017,2012,0520豪雨、0610豪雨、泰利颱風、蘇拉颱風、天秤颱風、0915豪雨,Heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin; heavy rain of 15 September,2012-05-13,1,153
+F040,2009-2017,2012,0520豪雨、0610豪雨、泰利颱風、蘇拉颱風、天秤颱風、0915豪雨、杰拉華颱風,Heavy rain of 20 May; heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin; heavy rain of 15 September; Typhoon Jelawat,2012-05-13,1,38
+F041,2009-2017,2012,0610豪雨、泰利颱風,Heavy rain of 10 June; Typhoon Talim,2012-05-22,9,319
+F042,2009-2017,2012,0610豪雨、泰利颱風、蘇拉颱風,Heavy rain of 10 June; Typhoon Talim; Typhoon Saola,2012-05-22,1,2
+F043,2009-2017,2012,0610豪雨、泰利颱風、蘇拉颱風、天秤颱風,Heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin,2012-05-22,0,19
+F044,2009-2017,2012,0610豪雨、泰利颱風、蘇拉颱風、天秤颱風、0915豪雨,Heavy rain of 10 June; Typhoon Talim; Typhoon Saola; Typhoon Tembin; heavy rain of 15 September,2012-05-22,1,57
+F045,2009-2017,2012,蘇拉颱風,Typhoon Saola,2012-06-28,101,1090
+F046,2009-2017,2012,蘇拉颱風、天秤颱風,Typhoon Saola; Typhoon Tembin,2012-06-28,122,1576
+F047,2009-2017,2012,蘇拉颱風、天秤颱風、0915豪雨,Typhoon Saola; Typhoon Tembin; heavy rain of 15 September,2012-06-28,36,814
+F048,2009-2017,2012,蘇拉颱風、天秤颱風、0915豪雨、杰拉華颱風,Typhoon Saola; Typhoon Tembin; heavy rain of 15 September; Typhoon Jelawat,2012-06-28,32,758
+F049,2009-2017,2012,天秤颱風,Typhoon Tembin,2012-08-22,0,6
+F050,2009-2017,2012,天秤颱風、0915豪雨,Typhoon Tembin; heavy rain of 15 September,2012-08-22,0,25
+F051,2009-2017,2012,0915豪雨,Heavy rain of 15 September,2012-08-26,6,267
+F052,2009-2017,2012,0915豪雨、杰拉華颱風,Heavy rain of 15 September; Typhoon Jelawat,2012-08-26,18,576
+F053,2009-2017,2012,杰拉華颱風,Typhoon Jelawat,2012-09-16,22,471
+F054,2009-2017,2013,0405豪雨,Heavy rain of 5 April,2013-03-07,0,91
+F055,2009-2017,2013,0405豪雨、0517豪雨,Heavy rain of 5 April; heavy rain of 17 May,2013-03-07,3,163
+F056,2009-2017,2013,0405豪雨、0517豪雨、蘇力颱風、潭美颱風、康芮颱風、天兔颱風、菲特颱風,Heavy rain of 5 April; heavy rain of 17 May; Typhoon Soulik; Typhoon Trami; Typhoon Kong-rey; Typhoon Usagi; Typhoon Fitow,2013-03-17,1,25
+F057,2009-2017,2013,0517豪雨,Heavy rain of 17 May,2013-04-16,15,589
+F058,2009-2017,2013,0517豪雨、蘇力颱風,Heavy rain of 17 May; Typhoon Soulik,2013-04-23,1,102
+F059,2009-2017,2013,0517豪雨、蘇力颱風、潭美颱風、康芮颱風、天兔颱風、菲特颱風,Heavy rain of 17 May; Typhoon Soulik; Typhoon Trami; Typhoon Kong-rey; Typhoon Usagi; Typhoon Fitow,2013-04-23,0,43
+F060,2009-2017,2013,蘇力颱風,Typhoon Soulik,2013-05-29,37,998
+F061,2009-2017,2013,蘇力颱風、潭美颱風、康芮颱風、天兔颱風、菲特颱風,Typhoon Soulik; Typhoon Trami; Typhoon Kong-rey; Typhoon Usagi; Typhoon Fitow,2013-06-03,58,1955
+F062,2009-2017,2014,麥德姆颱風,Typhoon Matmo,2013-06-28,91,1720
+F063,2009-2017,2013,潭美颱風、康芮颱風、天兔颱風、菲特颱風,Typhoon Trami; Typhoon Kong-rey; Typhoon Usagi; Typhoon Fitow,2013-07-14,18,557
+F064,2009-2017,2014,0520豪雨、0606豪雨,Heavy rain of 20 May; heavy rain of 6 June,2014-01-31,16,699
+F065,2009-2017,2014,0520豪雨,Heavy rain of 20 May,2014-02-17,2,171
+F066,2009-2017,2014,0520豪雨、0606豪雨、麥德姆颱風,Heavy rain of 20 May; heavy rain of 6 June; Typhoon Matmo,2014-02-23,8,252
+F067,2009-2017,2014,0520豪雨、0606豪雨、麥德姆颱風、鳳凰颱風,Heavy rain of 20 May; heavy rain of 6 June; Typhoon Matmo; Typhoon Fung-wong,2014-04-10,0,36
+F068,2009-2017,2014,0606豪雨,Heavy rain of 6 June,2014-05-25,4,157
+F069,2009-2017,2014,0606豪雨、麥德姆颱風,Heavy rain of 6 June; Typhoon Matmo,2014-05-25,3,63
+F070,2009-2017,2014,麥德姆颱風、鳳凰颱風,Typhoon Matmo; Typhoon Fung-wong,2014-06-16,46,1411
+F071,2009-2017,2014,鳳凰颱風,Typhoon Fung-wong,2014-07-07,92,1186
+F072,2009-2017,2015,0520豪雨,Heavy rain of 20 May,2015-04-01,7,674
+F073,2009-2017,2015,0520豪雨、蓮花颱風、昌鴻颱風,Heavy rain of 20 May; Typhoon Linfa; Typhoon Chan-hom,2015-04-03,0,37
+F074,2009-2017,2015,蓮花颱風、昌鴻颱風,Typhoon Linfa; Typhoon Chan-hom,2015-05-29,16,614
+F075,2009-2017,2015,蓮花颱風、昌鴻颱風、蘇迪勒颱風、天鵝颱風、杜鵑颱風,Typhoon Linfa; Typhoon Chan-hom; Typhoon Soudelor; Typhoon Goni; Typhoon Dujuan,2015-06-09,13,301
+F076,2009-2017,2015,蓮花颱風、昌鴻颱風、蘇迪勒颱風、天鵝颱風,Typhoon Linfa; Typhoon Chan-hom; Typhoon Soudelor; Typhoon Goni,2015-06-10,61,1006
+F077,2009-2017,2015,蘇迪勒颱風、天鵝颱風,Typhoon Soudelor; Typhoon Goni,2015-06-10,16,275
+F078,2009-2017,2015,蘇迪勒颱風,Typhoon Soudelor,2015-06-13,9,1092
+F079,2009-2017,2015,蘇迪勒颱風、天鵝颱風、杜鵑颱風,Typhoon Soudelor; Typhoon Goni; Typhoon Dujuan,2015-07-29,179,1815
+F080,2009-2017,2015,杜鵑颱風,Typhoon Dujuan,2015-09-01,19,545
+F081,2009-2017,2016,0611豪雨、0629豪雨、尼伯特颱風、0710豪雨,Heavy rain of 11 June; heavy rain of 29 June; Typhoon Nepartak; heavy rain of 10 July,2015-11-16,110,2066
+F082,2009-2017,2016,0611豪雨,Heavy rain of 11 June,2015-12-13,15,641
+F083,2009-2017,2016,0611豪雨、0629豪雨、尼伯特颱風、0710豪雨、莫蘭蒂颱風、馬勒卡颱風、梅姬颱風、艾利颱風、1012豪雨,Heavy rain of 11 June; heavy rain of 29 June; Typhoon Nepartak; heavy rain of 10 July; Typhoon Meranti; Typhoon Malakas; Typhoon Megi; Typhoon Aere; heavy rain of 12 October,2015-12-13,48,1418
+F084,2009-2017,2016,0611豪雨、0629豪雨,Heavy rain of 11 June; heavy rain of 29 June,2016-03-30,1,20
+F085,2009-2017,2016,0629豪雨、尼伯特颱風、0710豪雨,Heavy rain of 29 June; Typhoon Nepartak; heavy rain of 10 July,2016-06-16,66,1301
+F086,2009-2017,2016,0629豪雨、尼伯特颱風、0710豪雨、莫蘭蒂颱風、馬勒卡颱風、梅姬颱風、艾利颱風、1012豪雨,Heavy rain of 29 June; Typhoon Nepartak; heavy rain of 10 July; Typhoon Meranti; Typhoon Malakas; Typhoon Megi; Typhoon Aere; heavy rain of 12 October,2016-06-16,47,1198
+F087,2009-2017,2016,尼伯特颱風、0710豪雨,Typhoon Nepartak; heavy rain of 10 July,2016-07-04,0,17
+F088,2009-2017,2016,尼伯特颱風、0710豪雨、莫蘭蒂颱風、馬勒卡颱風、梅姬颱風、艾利颱風、1012豪雨,Typhoon Nepartak; heavy rain of 10 July; Typhoon Meranti; Typhoon Malakas; Typhoon Megi; Typhoon Aere; heavy rain of 12 October,2016-07-04,8,155
+F089,2009-2017,2016,莫蘭蒂颱風、馬勒卡颱風、梅姬颱風、艾利颱風、1012豪雨,Typhoon Meranti; Typhoon Malakas; Typhoon Megi; Typhoon Aere; heavy rain of 12 October,2016-07-13,1016,7030
+F090,2009-2017,2016,艾利颱風,Typhoon Aere,2016-11-14,21,640
+F091,2009-2017,2017,0601豪雨,Heavy rain of 1 June,2017-01-02,62,1775
+F092,2009-2017,2017,0601豪雨、0613豪雨,Heavy rain of 1 June; heavy rain of 13 June,2017-01-02,20,493
+F093,2009-2017,2017,0601豪雨、0613豪雨、尼莎颱風、0801豪雨,Heavy rain of 1 June; heavy rain of 13 June; Typhoon Nesat; heavy rain of 1 August,2017-01-02,14,412
+F094,2009-2017,2017,0601豪雨、0613豪雨、尼莎颱風、0801豪雨、1012豪雨,Heavy rain of 1 June; heavy rain of 13 June; Typhoon Nesat; heavy rain of 1 August; heavy rain of 12 October,2017-01-02,130,1803
+F095,2009-2017,2017,0613豪雨,Heavy rain of 13 June,2017-06-09,4,367
+F096,2009-2017,2017,0613豪雨、尼莎颱風、0801豪雨,Heavy rain of 13 June; Typhoon Nesat; heavy rain of 1 August,2017-06-09,11,329
+F097,2009-2017,2017,0613豪雨、尼莎颱風、0801豪雨、1012豪雨,Heavy rain of 13 June; Typhoon Nesat; heavy rain of 1 August; heavy rain of 12 October,2017-06-09,29,683
+F098,2009-2017,2017,尼莎颱風、0801豪雨、1012豪雨,Typhoon Nesat; heavy rain of 1 August; heavy rain of 12 October,2017-06-21,73,1327
+F099,2009-2017,2017,尼莎颱風、0801豪雨,Typhoon Nesat; heavy rain of 1 August,2017-06-22,5,128
+F100,2009-2017,2017,1012豪雨,Heavy rain of 12 October,2017-08-05,61,1029
