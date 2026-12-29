@@ -1,0 +1,95 @@
+bootstrap,seed
+site classes,3234555472
+all legacy sites,2403192408
+"site classes, slopes up to 39.5 degrees",238784845
+"all legacy sites, slopes up to 39.5 degrees",2991672485
+"shared definitions, 2018-2025",51276148
+"shared definitions, 2009-2017",3144992484
+"shared definitions, all legacy sites, 2018-2025",1202610884
+"shared definitions, all legacy sites, 2009-2017",4275375508
+slope of 0 to 20 degrees,1486084299
+slope of 20 to 30 degrees,1432085646
+slope of 30 to 39.5 degrees,1744421361
+slope of 39.5 to 50 degrees,910819141
+slope of 50 to 90 degrees,505329688
+"terrain quintiles, 2018-2025",3126365072
+"terrain quintiles, 2009-2017",1591100508
+"terrain quintiles, trend, 2018-2025",1321715920
+"terrain quintiles, trend, 2009-2017",4155090816
+"shared definitions, slope trend, 2018-2025",2884200761
+"shared definitions, slope trend, 2009-2017",2885743890
+slope trend,3291394839
+"area, 2018-2025",589887542
+"area, 2018-2025, without the largest landslide",220884803
+"area, 2009-2017",1617036954
+"area, 2010-2017",841607681
+search radius of 0 m,2130174414
+search radius of 100 m,3750045767
+rainfall of the event,823382683
+distance to roads and rivers,572572314
+centroid inside the polygon,4044441469
+landslides delineated once,3993422280
+landslides of 0.1 ha or more,142566303
+random points outside the landslides of the event,3388284575
+without possible earthquake landslides,4259635061
+events of 2018-2023,218289888
+distance,3589545693
+age and state,1904422261
+age of revegetated scars,3006667467
+years since canopy disturbance,2171320649
+"age of inventory scars, 2018-2025",1366553662
+"age of inventory scars, 2009-2017",2509580114
+"years since canopy loss, 2018-2025",3396125384
+"years since canopy loss, 2009-2017",244045756
+"canopy height, revegetated scars",529242347
+"canopy height, no recorded disturbance",611025563
+"canopy height, canopy disturbance",1707822027
+"canopy height, image after the last failure",921027544
+polygon of landslides around revegetated scars,2853510133
+share at 90 percent of the NBR,3768485147
+NBR state,745573124
+"NBR state, scars of less than one year included",125125463
+"NBR state, random points outside the landslides of the event",4060488232
+"NBR state, without two events",4042005650
+"NBR ratio, limited",2975598364
+NBR ratio,1149882931
+years to 90 percent of the NBR,3023748253
+NBR state of canopy disturbance,1489419654
+"revegetated scar, overlap",3447925975
+"revegetated scar, overlap in three classes",3257633496
+"revegetated scar, overlap of 10 to 90 percent",531843476
+"revegetated scar, direction",323727931
+"bare scar, overlap",82720904
+"bare scar, overlap in three classes",2392674986
+"bare scar, overlap of 10 to 90 percent",314895219
+"bare scar, direction",3742804716
+"inventory scar, overlap",1928953453
+"inventory scar, overlap in three classes",4169837928
+"inventory scar, overlap of 10 to 90 percent",3984006613
+"inventory scar, direction",2966552849
+"revegetated scar, direction, overlapping only",2368346172
+"bare scar, direction, overlapping only",940270057
+"inventory scar, direction, overlapping only",2538016078
+"landslide size, 2018-2025",3759174314
+"landslide size, 2009-2017",4276646117
+"earlier bare ground, canopy disturbance",1792820406
+"earlier bare ground, no recorded disturbance",792498022
+canopy disturbance never mapped as bare,1696441544
+"area under the curve, tested on 2018-2025",367454762
+"area under the curve, tested on 2009-2017",3212275350
+"highest susceptibility, tested on 2018-2025",3454380309
+"highest susceptibility, tested on 2009-2017",1954704072
+coverage,2623576708
+legacy sites inside and outside the statutory areas,1983636112
+"legacy sites outside the statutory areas, 2009-2017",4226768479
+changed and unchanged statutory areas,1782314231
+"bamboo, all sites",4258567143
+"bamboo, legacy sites left out in broadleaf forest",3336506556
+"bamboo, legacy sites left out in both",1001378019
+"susceptibility from terrain and rainfall, trend",2100309970
+"susceptibility from terrain and rainfall, cells",914964777
+"susceptibility from terrain and rainfall, cells, slopes up to 39.5 degrees",1699080163
+stand origin,550554931
+"stand origin, slopes up to 39.5 degrees",4008168082
+"plantations, all sites",344164502
+"plantations, no recorded disturbance",3065874145
