@@ -1,0 +1,526 @@
+section,period,quantity,unit,value,low,high
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_inside,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_50m,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_100m,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_inside_years,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_50m_years,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_inside_last,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_inside_first,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_50m_last,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of scar_50m_first,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of bare_inside,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of bare_50m,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of bare_any_year,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of canopy_loss,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of canopy_loss_year,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of canopy_loss_nbr,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of canopy_loss_years,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of canopy_recovery_ratio,count,0,,
+site classes rebuilt from the records,2018-2025,rows of the point table with another value of site_class,count,0,,
+terrain susceptibility,2018-2025,"area under the curve of the cross-validated scores, terrain",AUC,0.693676,,
+terrain susceptibility,2018-2025,"rows of the point table with another quintile, terrain",count,0,,
+terrain susceptibility,2018-2025,"area under the curve of the cross-validated scores, terrain and rainfall",AUC,0.697986,,
+terrain susceptibility,2018-2025,"rows of the point table with another quintile, terrain and rainfall",count,0,,
+concentration,2018-2025,events with landslides in broadleaf forest,count,39,,
+concentration,2018-2025,landslides,count,5744,,
+concentration,2018-2025,rows of random points,count,22415,,
+concentration,2018-2025,random points,count,6796,,
+concentration,2009-2017,events with landslides in broadleaf forest,count,89,,
+concentration,2009-2017,landslides,count,6033,,
+concentration,2009-2017,rows of random points,count,70145,,
+concentration,2009-2017,random points,count,12861,,
+concentration,2018-2025,events with at least 50 landslides,count,11,,
+concentration,2018-2025,share of the landslides in events with at least 50 landslides,%,94.4812,,
+concentration,2018-2025,share of the landslides in events of 2024 and 2025,%,70.1602,,
+concentration,2009-2017,share of the landslides in events of 2009,%,49.3121,,
+concentration,2018-2025,"bare scar, share of the landslides",%,24.3733,,
+concentration,2018-2025,"bare scar, share of the random points",%,4.88066,,
+concentration,2018-2025,"bare scar, frequency ratio",ratio,4.99384,,
+concentration,2018-2025,"revegetated scar, share of the landslides",%,13.2312,,
+concentration,2018-2025,"revegetated scar, share of the random points",%,5.31787,,
+concentration,2018-2025,"revegetated scar, frequency ratio",ratio,2.48806,,
+concentration,2018-2025,"canopy disturbance, share of the landslides",%,11.8907,,
+concentration,2018-2025,"canopy disturbance, share of the random points",%,7.62882,,
+concentration,2018-2025,"canopy disturbance, frequency ratio",ratio,1.55865,,
+concentration,2018-2025,"all legacy sites, share of the landslides",%,49.4951,,
+concentration,2018-2025,"all legacy sites, share of the random points",%,17.8273,,
+concentration,2018-2025,"all legacy sites, frequency ratio",ratio,2.77636,,
+concentration,2018-2025,"all legacy sites, share of the landslides, every event with the same weight",%,49.7432,,
+concentration,2018-2025,"all legacy sites, share of the random points, every event with the same weight",%,18.0034,,
+concentration,2018-2025,bare scar,odds ratio,9.09305,5.813089505598141,12.056752602704933
+concentration,2018-2025,revegetated scar,odds ratio,3.49641,2.238854003046283,4.451427117430359
+concentration,2018-2025,canopy disturbance,odds ratio,2.44659,1.9678564369183322,2.8941006968998706
+concentration,2018-2025,bare scar against revegetated scar,odds ratio,2.60068,2.1477839204641938,3.213628046680618
+concentration,2018-2025,landslides attributable to legacy sites,%,38.1704,28.350942771941902,45.12547090394196
+concentration,2018-2025,all legacy sites,odds ratio,4.40591,3.143222914371931,5.409952017270289
+concentration,2018-2025,"bare scar, slopes up to 39.5 degrees",odds ratio,14.8309,8.08683951395292,22.378030535329085
+concentration,2018-2025,"revegetated scar, slopes up to 39.5 degrees",odds ratio,4.72595,2.8637626905146334,6.282735243252673
+concentration,2018-2025,"canopy disturbance, slopes up to 39.5 degrees",odds ratio,2.69274,2.0630670885603752,3.4369981219616617
+concentration,2018-2025,"bare scar against revegetated scar, slopes up to 39.5 degrees",odds ratio,3.13818,2.4770262288569884,3.9454918077926755
+concentration,2018-2025,"landslides attributable to legacy sites, slopes up to 39.5 degrees",%,43.7387,30.786458667241174,54.019687181852085
+concentration,2018-2025,"all legacy sites, slopes up to 39.5 degrees",odds ratio,5.82289,3.8833266983768384,7.675286531611992
+concentration,2018-2025,"shared definitions, inventory scar, share of the landslides",%,29.335,,
+concentration,2018-2025,"shared definitions, inventory scar, share of the random points",%,8.06157,,
+concentration,2018-2025,"shared definitions, inventory scar, frequency ratio",ratio,3.63887,,
+concentration,2018-2025,"shared definitions, canopy disturbance, share of the landslides",%,14.7981,,
+concentration,2018-2025,"shared definitions, canopy disturbance, share of the random points",%,8.21325,,
+concentration,2018-2025,"shared definitions, canopy disturbance, frequency ratio",ratio,1.80173,,
+concentration,2018-2025,"shared definitions, all legacy sites, share of the landslides",%,44.133,,
+concentration,2018-2025,"shared definitions, all legacy sites, share of the random points",%,16.2748,,
+concentration,2018-2025,"shared definitions, all legacy sites, frequency ratio",ratio,2.71174,,
+concentration,2018-2025,"shared definitions, inventory scar",odds ratio,5.04183,3.422327266967887,6.418063610873549
+concentration,2018-2025,"shared definitions, canopy disturbance",odds ratio,2.66378,2.117477667650129,3.184216115259441
+concentration,2018-2025,"shared definitions, all legacy sites",odds ratio,3.8657,2.776467349326642,4.694634791549036
+concentration,2009-2017,"shared definitions, inventory scar, share of the landslides",%,19.4431,,
+concentration,2009-2017,"shared definitions, inventory scar, share of the random points",%,5.59698,,
+concentration,2009-2017,"shared definitions, inventory scar, frequency ratio",ratio,3.47385,,
+concentration,2009-2017,"shared definitions, canopy disturbance, share of the landslides",%,19.6088,,
+concentration,2009-2017,"shared definitions, canopy disturbance, share of the random points",%,10.1547,,
+concentration,2009-2017,"shared definitions, canopy disturbance, frequency ratio",ratio,1.93101,,
+concentration,2009-2017,"shared definitions, all legacy sites, share of the landslides",%,39.0519,,
+concentration,2009-2017,"shared definitions, all legacy sites, share of the random points",%,15.7517,,
+concentration,2009-2017,"shared definitions, all legacy sites, frequency ratio",ratio,2.47922,,
+concentration,2009-2017,"shared definitions, inventory scar",odds ratio,5.02568,4.658884504619686,5.7485218669685985
+concentration,2009-2017,"shared definitions, canopy disturbance",odds ratio,2.79433,2.238601881015262,4.330417205562241
+concentration,2009-2017,"shared definitions, all legacy sites",odds ratio,3.58036,2.996323328962052,4.805995137309368
+concentration,2018-2025,"all legacy sites, slope of 0 to 20 degrees",odds ratio,5.25933,3.8573288492643742,8.115901374871642
+concentration,2018-2025,"all legacy sites, slope of 20 to 30 degrees",odds ratio,7.9229,5.1253073209373845,11.498009140033481
+concentration,2018-2025,"all legacy sites, slope of 30 to 39.5 degrees",odds ratio,5.28545,3.5190265061654578,6.90486235257362
+concentration,2018-2025,"all legacy sites, slope of 39.5 to 50 degrees",odds ratio,3.74723,2.8569997223637076,4.779242178337099
+concentration,2018-2025,"all legacy sites, slope of 50 to 90 degrees",odds ratio,2.36967,1.8150709983258915,3.2242257552386455
+concentration,2018-2025,"shared definitions, all legacy sites, quintile 1 of terrain susceptibility",odds ratio,6.71123,4.138858667699178,10.010695337310784
+concentration,2018-2025,"shared definitions, all legacy sites, quintile 2 of terrain susceptibility",odds ratio,5.05884,2.768567062449909,7.453665602581765
+concentration,2018-2025,"shared definitions, all legacy sites, quintile 3 of terrain susceptibility",odds ratio,5.33677,3.521774764758076,7.188126996059577
+concentration,2018-2025,"shared definitions, all legacy sites, quintile 4 of terrain susceptibility",odds ratio,4.03885,2.725601916222732,4.963047446167458
+concentration,2018-2025,"shared definitions, all legacy sites, quintile 5 of terrain susceptibility",odds ratio,2.98172,2.3065627177886676,3.7783168382532786
+concentration,2018-2025,"shared definitions, change of the odds ratio per quintile of terrain susceptibility",factor,0.813552,0.7289720482838389,0.9293344117493377
+concentration,2018-2025,"shared definitions, change of the odds ratio per degree of slope",factor,0.975526,0.9619626945354101,0.9920887602722716
+concentration,2009-2017,"shared definitions, all legacy sites, quintile 1 of terrain susceptibility",odds ratio,3.13638,2.2863709186597228,6.511715640901808
+concentration,2009-2017,"shared definitions, all legacy sites, quintile 2 of terrain susceptibility",odds ratio,3.03436,2.3844576502266213,5.387725687610977
+concentration,2009-2017,"shared definitions, all legacy sites, quintile 3 of terrain susceptibility",odds ratio,3.34246,2.4846877355069803,5.722595721758445
+concentration,2009-2017,"shared definitions, all legacy sites, quintile 4 of terrain susceptibility",odds ratio,4.107,3.2146743698105853,6.603814218441686
+concentration,2009-2017,"shared definitions, all legacy sites, quintile 5 of terrain susceptibility",odds ratio,3.55445,3.1457071548280515,4.40472399287877
+concentration,2009-2017,"shared definitions, change of the odds ratio per quintile of terrain susceptibility",factor,1.03516,0.8776771572852171,1.1046947431622334
+concentration,2009-2017,"shared definitions, change of the odds ratio per degree of slope",factor,1.00912,0.9836523545466389,1.0216039775683252
+concentration,2018-2025,"all legacy sites, change of the odds ratio per degree of slope",factor,0.972176,0.9563197107036973,0.9888491179374408
+concentration,2018-2025,landslide area,ha,3729.01,,
+concentration,2018-2025,"shared definitions, share of the landslides on legacy sites",%,44.133,,
+concentration,2018-2025,"shared definitions, share of the landslide area on legacy sites",%,61.6789,45.15168404301286,77.36874074713106
+concentration,2018-2025,"landslide area, without the largest landslide",ha,3010.24,,
+concentration,2018-2025,"shared definitions, share of the landslides on legacy sites, without the largest landslide",%,44.1233,,
+concentration,2018-2025,"shared definitions, share of the landslide area on legacy sites, without the largest landslide",%,52.5287,43.4666531564349,57.99119980074884
+concentration,2009-2017,landslide area,ha,12682.5,,
+concentration,2009-2017,"shared definitions, share of the landslides on legacy sites",%,39.0519,,
+concentration,2009-2017,"shared definitions, share of the landslide area on legacy sites",%,33.758,27.940967569393393,63.831265246438186
+concentration,2009-2017,"landslide area, events of 2009",ha,10171.4,,
+concentration,2009-2017,"shared definitions, share of the landslides on legacy sites, events of 2009",%,28.2689,,
+concentration,2009-2017,"shared definitions, share of the landslide area on legacy sites, events of 2009",%,26.8697,,
+concentration,2009-2017,"landslide area, events of 2010-2017",ha,2511.02,,
+concentration,2009-2017,"shared definitions, share of the landslides on legacy sites, events of 2010-2017",%,49.5422,,
+concentration,2009-2017,"shared definitions, share of the landslide area on legacy sites, events of 2010-2017",%,61.6605,55.473740503344025,66.43944738387378
+settings,2018-2025,"bare scar, cutoff date of the own polygon for landslides, errors clustered by point",odds ratio,10.5655,9.082072860632538,12.29121092071719
+settings,2018-2025,"revegetated scar, cutoff date of the own polygon for landslides, errors clustered by point",odds ratio,4.07245,3.485424514536617,4.758339614076187
+settings,2018-2025,"canopy disturbance, cutoff date of the own polygon for landslides, errors clustered by point",odds ratio,2.44202,2.1292038668590516,2.8007954617418105
+settings,2018-2025,"bare scar, search radius of 0 m",odds ratio,7.67791,4.279836744108453,11.873497504720454
+settings,2018-2025,"revegetated scar, search radius of 0 m",odds ratio,9.47392,5.131234845370759,13.613783602630583
+settings,2018-2025,"canopy disturbance, search radius of 0 m",odds ratio,2.92762,2.3382538537830677,3.4220368440735847
+settings,2018-2025,"bare scar against revegetated scar, search radius of 0 m",odds ratio,0.810426,0.6053861815298303,1.1446763228740924
+settings,2018-2025,"bare scar, search radius of 100 m for revegetated scars",odds ratio,9.51767,6.172799210125131,12.58155592599829
+settings,2018-2025,"revegetated scar, search radius of 100 m for revegetated scars",odds ratio,2.53924,1.884867080818659,3.0207628407276106
+settings,2018-2025,"canopy disturbance, search radius of 100 m for revegetated scars",odds ratio,2.55185,2.142881101791244,2.9683648513130083
+settings,2018-2025,"bare scar, with total and maximum 24 h rainfall",odds ratio,8.98805,6.237367943618297,11.719081124442765
+settings,2018-2025,"revegetated scar, with total and maximum 24 h rainfall",odds ratio,3.33838,2.401077721056819,4.266882162200659
+settings,2018-2025,"canopy disturbance, with total and maximum 24 h rainfall",odds ratio,2.46066,1.9856492032032405,2.8761641119098678
+settings,2018-2025,"bare scar, with distance to roads and rivers",odds ratio,9.23179,6.026417581095504,12.186923018502807
+settings,2018-2025,"revegetated scar, with distance to roads and rivers",odds ratio,3.53233,2.343373206963762,4.415504223289016
+settings,2018-2025,"canopy disturbance, with distance to roads and rivers",odds ratio,2.43933,1.976951716334654,2.8600078640098374
+settings,2018-2025,"bare scar, with blocks of 20 km, errors clustered by point",odds ratio,10.495,8.889906941744336,12.390002543768386
+settings,2018-2025,"revegetated scar, with blocks of 20 km, errors clustered by point",odds ratio,3.76562,3.1746399749354306,4.466610197963399
+settings,2018-2025,"canopy disturbance, with blocks of 20 km, errors clustered by point",odds ratio,2.79661,2.412630114586397,3.241710952371727
+settings,2018-2025,"bare scar, with blocks of 10 km, errors clustered by point",odds ratio,11.6165,9.831515001828794,13.725600954805959
+settings,2018-2025,"revegetated scar, with blocks of 10 km, errors clustered by point",odds ratio,3.75123,3.155274237564014,4.459747767881142
+settings,2018-2025,"canopy disturbance, with blocks of 10 km, errors clustered by point",odds ratio,2.89281,2.484720949069954,3.3679122765551064
+settings,2018-2025,"bare scar, landslides with the centroid outside their polygon left out",odds ratio,8.74328,5.46501227453333,11.511314078097508
+settings,2018-2025,"revegetated scar, landslides with the centroid outside their polygon left out",odds ratio,3.28581,2.1263601824197513,4.079771103707439
+settings,2018-2025,"canopy disturbance, landslides with the centroid outside their polygon left out",odds ratio,2.42218,1.9117905243621593,2.8702362022903523
+settings,2018-2025,"bare scar, landslides delineated twice left out",odds ratio,9.08182,5.896063471486398,11.96290785134983
+settings,2018-2025,"revegetated scar, landslides delineated twice left out",odds ratio,3.49152,2.3516854621688568,4.352878542605798
+settings,2018-2025,"canopy disturbance, landslides delineated twice left out",odds ratio,2.43436,1.9500417130365146,2.890334465504449
+settings,2018-2025,"bare scar, landslides smaller than 0.1 ha left out",odds ratio,9.76896,6.604157824108364,12.583948126344719
+settings,2018-2025,"revegetated scar, landslides smaller than 0.1 ha left out",odds ratio,3.88906,2.7160264175955375,4.766977604421723
+settings,2018-2025,"canopy disturbance, landslides smaller than 0.1 ha left out",odds ratio,2.55247,2.0989337802023136,2.96124563046772
+settings,2018-2025,"bare scar, random points inside landslides of the same event left out",odds ratio,9.13207,5.81910969979947,12.022247631053656
+settings,2018-2025,"revegetated scar, random points inside landslides of the same event left out",odds ratio,3.51715,2.3166611063157014,4.40386657590293
+settings,2018-2025,"canopy disturbance, random points inside landslides of the same event left out",odds ratio,2.44604,1.978036721560647,2.883555436874843
+settings,2018-2025,"bare scar, landslides that may date from the earthquake of 3 April 2024 left out",odds ratio,8.30398,5.390817070194949,11.070107031516478
+settings,2018-2025,"revegetated scar, landslides that may date from the earthquake of 3 April 2024 left out",odds ratio,3.21383,2.2056465010474104,3.905060637713465
+settings,2018-2025,"canopy disturbance, landslides that may date from the earthquake of 3 April 2024 left out",odds ratio,2.36244,1.965068798337812,2.7511918769928956
+settings,2018-2025,"bare scar, events of 2018-2023",odds ratio,7.39907,4.078240039192867,14.200344921727053
+settings,2018-2025,"revegetated scar, events of 2018-2023",odds ratio,1.77031,1.170942886387924,3.3948148108128047
+settings,2018-2025,"canopy disturbance, events of 2018-2023",odds ratio,1.9324,1.6956148950813803,2.3702658628368964
+settings,2018-2025,"bare scar, one event left out at a time, smallest and largest estimate",odds ratio,,8.215042853665494,10.218249580534486
+settings,2018-2025,"revegetated scar, one event left out at a time, smallest and largest estimate",odds ratio,,3.204325018806047,3.846675264350082
+settings,2018-2025,"canopy disturbance, one event left out at a time, smallest and largest estimate",odds ratio,,2.2754614219224383,2.533888892549592
+settings,2018-2025,"bare scar, conditional logistic regression, errors clustered by point",odds ratio,9.05017,7.45921291693046,10.980453708588023
+settings,2018-2025,"revegetated scar, conditional logistic regression, errors clustered by point",odds ratio,3.49092,2.892662716499579,4.212905886671236
+settings,2018-2025,"canopy disturbance, conditional logistic regression, errors clustered by point",odds ratio,2.44461,2.0829662263228212,2.8690361744524364
+settings,2018-2025,events pooled with random effects,count,11,,
+settings,2018-2025,"all legacy sites, pooled over the events, 95% interval of the mean",odds ratio,4.23663,3.2545290452348823,5.515083508270344
+settings,2018-2025,"all legacy sites, pooled over the events, 95% prediction interval of one event",odds ratio,4.23663,1.575967208719502,11.38919602213397
+distance and time,2018-2025,inside a bare scar,odds ratio,10.4754,5.59401173676874,16.227677398912135
+distance and time,2018-2025,1-50 m from a bare scar,odds ratio,9.38685,6.360345057549955,12.443914504916124
+distance and time,2018-2025,inside a revegetated scar,odds ratio,9.50646,5.391898662857964,13.279482012383687
+distance and time,2018-2025,1-50 m from a revegetated scar,odds ratio,2.97094,2.0915135053475833,3.8509782117983042
+distance and time,2018-2025,50-100 m from a revegetated scar,odds ratio,1.66091,1.4010939096214907,2.018786440434932
+distance and time,2018-2025,"inside a bare scar, landslides",count,184,,
+distance and time,2018-2025,"inside a bare scar, rows of random points",count,133,,
+distance and time,2018-2025,"1-50 m from a bare scar, landslides",count,1216,,
+distance and time,2018-2025,"1-50 m from a bare scar, rows of random points",count,961,,
+distance and time,2018-2025,"inside a revegetated scar, landslides",count,203,,
+distance and time,2018-2025,"inside a revegetated scar, rows of random points",count,130,,
+distance and time,2018-2025,"1-50 m from a revegetated scar, landslides",count,557,,
+distance and time,2018-2025,"1-50 m from a revegetated scar, rows of random points",count,1062,,
+distance and time,2018-2025,"50-100 m from a revegetated scar, landslides",count,442,,
+distance and time,2018-2025,"50-100 m from a revegetated scar, rows of random points",count,1680,,
+distance and time,2018-2025,landslides 1-50 m from a revegetated scar whose polygon overlaps earlier failed ground,%,74.6858,67.81165175429777,80.04812872441013
+distance and time,2018-2025,"revegetated scar, less than 1 year after the failure",odds ratio,9.30091,6.485773242105368,12.470670458609478
+distance and time,2018-2025,"revegetated scar, 1-10 years after the failure",odds ratio,6.91834,4.457251607491809,9.580528219144124
+distance and time,2018-2025,"revegetated scar, 10 years or more after the failure",odds ratio,2.47918,1.3724113187943887,3.3095159577796074
+distance and time,2018-2025,"bare scar, less than 1 year after the failure",odds ratio,15.597,7.0921903105848045,27.28557309765373
+distance and time,2018-2025,"bare scar, 1-10 years after the failure",odds ratio,13.0925,7.617377195108152,19.549058407544596
+distance and time,2018-2025,"bare scar, 10 years or more after the failure",odds ratio,7.94665,4.223393185592475,11.149777681052482
+distance and time,2018-2025,"bare scar, not in the inventory",odds ratio,7.56736,5.22933368864938,10.021197034207148
+distance and time,2018-2025,"revegetated scar, less than 1 year after the failure, landslides",count,95,,
+distance and time,2018-2025,"revegetated scar, less than 1 year after the failure, rows of random points",count,62,,
+distance and time,2018-2025,"revegetated scar, 1-10 years after the failure, landslides",count,217,,
+distance and time,2018-2025,"revegetated scar, 1-10 years after the failure, rows of random points",count,196,,
+distance and time,2018-2025,"revegetated scar, 10 years or more after the failure, landslides",count,448,,
+distance and time,2018-2025,"revegetated scar, 10 years or more after the failure, rows of random points",count,934,,
+distance and time,2018-2025,"bare scar, less than 1 year after the failure, landslides",count,130,,
+distance and time,2018-2025,"bare scar, less than 1 year after the failure, rows of random points",count,62,,
+distance and time,2018-2025,"bare scar, 1-10 years after the failure, landslides",count,338,,
+distance and time,2018-2025,"bare scar, 1-10 years after the failure, rows of random points",count,196,,
+distance and time,2018-2025,"bare scar, 10 years or more after the failure, landslides",count,457,,
+distance and time,2018-2025,"bare scar, 10 years or more after the failure, rows of random points",count,357,,
+distance and time,2018-2025,"bare scar, not in the inventory, landslides",count,475,,
+distance and time,2018-2025,"bare scar, not in the inventory, rows of random points",count,479,,
+distance and time,2018-2025,"bare scar against revegetated scar, 1-10 years after the failure",odds ratio,1.89244,1.1748780003315404,2.7965828917120334
+distance and time,2018-2025,"bare scar against revegetated scar, 10 years or more after the failure",odds ratio,3.20536,2.552477634160589,3.861786828102366
+distance and time,2018-2025,"revegetated scar, 0-5 years after the failure",odds ratio,8.61053,4.954144993870284,11.641922480073518
+distance and time,2018-2025,"revegetated scar, 5-10 years after the failure",odds ratio,6.87771,4.421088131009965,9.831311224492454
+distance and time,2018-2025,"revegetated scar, 0-5 years against 10 years or more after the failure",odds ratio,3.4791,2.3827497352171187,5.547550627168036
+distance and time,2018-2025,"canopy disturbance, 0-10 years after the loss",odds ratio,4.31955,3.3660123186245405,6.009680952821764
+distance and time,2018-2025,"canopy disturbance, 10-20 years after the loss",odds ratio,3.31408,2.2235406113103133,4.044129747368912
+distance and time,2018-2025,"canopy disturbance, 20 years or more after the loss",odds ratio,1.48461,1.0857544816463771,2.003215511879636
+distance and time,2018-2025,"canopy disturbance, 0-10 against 10-20 years after the loss",odds ratio,1.30339,0.9578960404758248,2.2686385785298966
+distance and time,2018-2025,"canopy disturbance, 0-10 against 20 years or more after the loss",odds ratio,2.90955,2.3939368309668563,3.8617482331366073
+distance and time,2018-2025,"shared definitions, inventory scar, 0-5 years after the failure",odds ratio,11.1269,6.638357084561353,15.380483883153458
+distance and time,2018-2025,"shared definitions, inventory scar, 5-10 years after the failure",odds ratio,8.19386,5.310216077335062,11.062543816410312
+distance and time,2018-2025,"shared definitions, inventory scar, 10 years or more after the failure",odds ratio,3.50779,2.0595306526603383,4.626055119006187
+distance and time,2018-2025,"shared definitions, inventory scar, 0-5 years after the failure, landslides",count,335,,
+distance and time,2018-2025,"shared definitions, inventory scar, 0-5 years after the failure, rows of random points",count,202,,
+distance and time,2018-2025,"shared definitions, inventory scar, 5-10 years after the failure, landslides",count,445,,
+distance and time,2018-2025,"shared definitions, inventory scar, 5-10 years after the failure, rows of random points",count,314,,
+distance and time,2018-2025,"shared definitions, inventory scar, 10 years or more after the failure, landslides",count,905,,
+distance and time,2018-2025,"shared definitions, inventory scar, 10 years or more after the failure, rows of random points",count,1291,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 0-5 years after the loss",odds ratio,3.42807,2.604547356995384,4.880379869746488
+distance and time,2018-2025,"shared definitions, canopy disturbance, 5-10 years after the loss",odds ratio,7.31359,4.400861924142843,10.296952881483776
+distance and time,2018-2025,"shared definitions, canopy disturbance, 10-20 years after the loss",odds ratio,3.26581,2.2959510212664074,3.9544152005651716
+distance and time,2018-2025,"shared definitions, canopy disturbance, 20 years or more after the loss",odds ratio,1.48831,1.0737127855836357,1.9653351633639977
+distance and time,2018-2025,"shared definitions, canopy disturbance, 0-5 years after the loss, landslides",count,113,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 0-5 years after the loss, rows of random points",count,176,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 5-10 years after the loss, landslides",count,179,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 5-10 years after the loss, rows of random points",count,178,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 10-20 years after the loss, landslides",count,292,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 10-20 years after the loss, rows of random points",count,533,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 20 years or more after the loss, landslides",count,266,,
+distance and time,2018-2025,"shared definitions, canopy disturbance, 20 years or more after the loss, rows of random points",count,954,,
+distance and time,2009-2017,"shared definitions, inventory scar, 0-5 years after the failure",odds ratio,6.04786,5.151877537613641,7.462964874489135
+distance and time,2009-2017,"shared definitions, inventory scar, 5-10 years after the failure",odds ratio,3.96026,3.142003201442151,4.717761656873752
+distance and time,2009-2017,"shared definitions, inventory scar, 10 years or more after the failure",odds ratio,6.29074,3.214949679789308,14.325783701117834
+distance and time,2009-2017,"shared definitions, inventory scar, 0-5 years after the failure, landslides",count,706,,
+distance and time,2009-2017,"shared definitions, inventory scar, 0-5 years after the failure, rows of random points",count,2012,,
+distance and time,2009-2017,"shared definitions, inventory scar, 5-10 years after the failure, landslides",count,450,,
+distance and time,2009-2017,"shared definitions, inventory scar, 5-10 years after the failure, rows of random points",count,1867,,
+distance and time,2009-2017,"shared definitions, inventory scar, 10 years or more after the failure, landslides",count,17,,
+distance and time,2009-2017,"shared definitions, inventory scar, 10 years or more after the failure, rows of random points",count,69,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 0-5 years after the loss",odds ratio,6.33723,4.598584104366385,10.675337779027197
+distance and time,2009-2017,"shared definitions, canopy disturbance, 5-10 years after the loss",odds ratio,2.40502,1.8129368082975277,5.06455113532843
+distance and time,2009-2017,"shared definitions, canopy disturbance, 10-20 years after the loss",odds ratio,1.66089,1.2932936463017493,2.5579907467240584
+distance and time,2009-2017,"shared definitions, canopy disturbance, 20 years or more after the loss",odds ratio,2.0341,1.3237340893940488,3.3809795359965333
+distance and time,2009-2017,"shared definitions, canopy disturbance, 0-5 years after the loss, landslides",count,492,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 0-5 years after the loss, rows of random points",count,1385,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 5-10 years after the loss, landslides",count,317,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 5-10 years after the loss, rows of random points",count,1670,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 10-20 years after the loss, landslides",count,285,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 10-20 years after the loss, rows of random points",count,3056,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 20 years or more after the loss, landslides",count,89,,
+distance and time,2009-2017,"shared definitions, canopy disturbance, 20 years or more after the loss, rows of random points",count,1048,,
+distance and time,2018-2025,"median canopy height, revegetated scars, landslides",m,6,,
+distance and time,2018-2025,"canopy height available, revegetated scars, landslides",count,754,,
+distance and time,2018-2025,"median canopy height, revegetated scars, random points",m,10,,
+distance and time,2018-2025,"canopy height available, revegetated scars, random points",count,1143,,
+distance and time,2018-2025,"canopy height, per 5 m, revegetated scars",odds ratio,0.732277,0.6586019580334158,0.7958873965615825
+distance and time,2018-2025,"median canopy height, no recorded disturbance, landslides",m,11.5,,
+distance and time,2018-2025,"canopy height available, no recorded disturbance, landslides",count,2836,,
+distance and time,2018-2025,"median canopy height, no recorded disturbance, random points",m,14,,
+distance and time,2018-2025,"canopy height available, no recorded disturbance, random points",count,17325,,
+distance and time,2018-2025,"canopy height, per 5 m, no recorded disturbance",odds ratio,0.787704,0.7079264364401586,0.852021466907496
+distance and time,2018-2025,"median canopy height, canopy disturbance, landslides",m,6,,
+distance and time,2018-2025,"canopy height available, canopy disturbance, landslides",count,667,,
+distance and time,2018-2025,"median canopy height, canopy disturbance, random points",m,10,,
+distance and time,2018-2025,"canopy height available, canopy disturbance, random points",count,1616,,
+distance and time,2018-2025,"canopy height, per 5 m, canopy disturbance",odds ratio,0.7315,0.6122942753154634,0.8312817710353771
+distance and time,2018-2025,"canopy height, per 5 m, revegetated scars, height image after the last failure",odds ratio,0.709592,0.6261316176220111,0.7968205115773733
+vegetation recovery,2018-2025,"NBR 1 years after the failure, median of the landslides inside revegetated scars",% of the year before the failure,84.966,,
+vegetation recovery,2018-2025,landslides inside revegetated scars with an NBR 1 years after the failure,count,175,,
+vegetation recovery,2018-2025,"NBR 5 years after the failure, median of the landslides inside revegetated scars",% of the year before the failure,94.6273,,
+vegetation recovery,2018-2025,landslides inside revegetated scars with an NBR 5 years after the failure,count,168,,
+vegetation recovery,2018-2025,"NBR 10 years after the failure, median of the landslides inside revegetated scars",% of the year before the failure,98.7077,,
+vegetation recovery,2018-2025,landslides inside revegetated scars with an NBR 10 years after the failure,count,116,,
+vegetation recovery,2018-2025,"NBR 15 years after the failure, median of the landslides inside revegetated scars",% of the year before the failure,102.888,,
+vegetation recovery,2018-2025,landslides inside revegetated scars with an NBR 15 years after the failure,count,53,,
+vegetation recovery,2018-2025,"landslides inside revegetated scars, failed one year or more before",count,175,,
+vegetation recovery,2018-2025,landslides inside revegetated scars at 90% of the NBR before the failure,%,85.7143,80.314662371749,92.68373445323857
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, landslides",count,88,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, rows of random points",count,60,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, random points",count,16,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, landslides",count,62,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, rows of random points",count,42,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, random points",count,17,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, landslides",count,25,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, rows of random points",count,24,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, random points",count,10,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it",odds ratio,8.17107,3.581262736739743,11.798988369793452
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%",odds ratio,7.78932,4.840021632954269,11.031444367266376
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%",odds ratio,8.21762,2.581037797580981,19.66934072591935
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, errors clustered by point",odds ratio,8.17107,4.606777328881013,14.493080244430507
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, errors clustered by point",odds ratio,7.78932,3.846621781004204,15.773188898167916
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, errors clustered by point",odds ratio,8.21762,3.3923631862913344,19.90627560758775
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, failures of less than one year before included",odds ratio,8.16783,3.683010602483057,11.737001135033255
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, failures of less than one year before included",odds ratio,10.4835,5.836647321876424,14.374245599979515
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, failures of less than one year before included",odds ratio,8.78199,3.417530616632005,17.7130905158344
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, random points inside landslides of the same event left out",odds ratio,8.31364,3.7140936273133995,11.901100166197649
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, random points inside landslides of the same event left out",odds ratio,8.34478,5.308796334741502,11.897538059376549
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, random points inside landslides of the same event left out",odds ratio,8.22104,2.4253983260553356,20.537411690456434
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, without Typhoon Gaemi and the heavy rain of 28 July 2025",odds ratio,5.2359,2.280958847708711,9.104954016184452
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, without Typhoon Gaemi and the heavy rain of 28 July 2025",odds ratio,7.64599,3.5683641009362113,13.605391530855721
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, without Typhoon Gaemi and the heavy rain of 28 July 2025",odds ratio,4.98303,1.2183931216971906,13.735371939007283
+vegetation recovery,2018-2025,"inside revegetated scars, NBR fell below 90% of the level before the failure and regained it, one event left out at a time, smallest and largest estimate",odds ratio,,6.444383884613526,9.110827992001218
+vegetation recovery,2018-2025,"inside revegetated scars, NBR never observed below 90%, one event left out at a time, smallest and largest estimate",odds ratio,,7.147349585480923,8.653957643413861
+vegetation recovery,2018-2025,"inside revegetated scars, NBR still below 90%, one event left out at a time, smallest and largest estimate",odds ratio,,4.383147336862947,10.545946252959169
+vegetation recovery,2018-2025,"landslides after the NBR regained 90%, share of Typhoon Gaemi and the heavy rain of 28 July 2025",%,60.2273,,
+vegetation recovery,2018-2025,"inside revegetated scars, NBR at the level before the failure, ratio limited to 0.5-1.2",odds ratio,8.26967,4.652980409352314,11.847788233302738
+vegetation recovery,2018-2025,"inside revegetated scars, per 10 percentage points of the NBR ratio, ratio limited to 0.5-1.2",factor,0.914883,0.7701486408333995,1.096021711202865
+vegetation recovery,2018-2025,"inside revegetated scars, NBR at the level before the failure, ratio not limited",odds ratio,9.01396,4.8973371749363706,12.85264037378443
+vegetation recovery,2018-2025,"inside revegetated scars, per 10 percentage points of the NBR ratio, ratio not limited",factor,0.897017,0.8375330724262179,0.9796169562812819
+vegetation recovery,2018-2025,landslides inside revegetated scars with an NBR loss of 0.10 or more,count,91,,
+vegetation recovery,2018-2025,"of these, returned to 90% of the NBR before the failure",count,77,,
+vegetation recovery,2018-2025,median time to 90% of the NBR before the failure,years,8,6.0,9.0
+vegetation recovery,2018-2025,"canopy disturbance, NBR below 90% of the level before the loss",odds ratio,2.49777,1.858342633718349,3.2934273449358824
+vegetation recovery,2018-2025,"canopy disturbance, NBR at 90% or more of the level before the loss",odds ratio,2.43222,1.9781294507066718,2.8042029026531266
+vegetation recovery,2018-2025,landslides of the nine events with a Sentinel-2 image on the cutoff date,count,3916,,
+vegetation recovery,2018-2025,"of these, with a clear pixel",count,3514,,
+vegetation recovery,2018-2025,"median NDVI before the event, no recorded disturbance, landslides (10th and 90th percentile)",NDVI,0.825248,0.6730018,0.8771579
+vegetation recovery,2018-2025,"median NDVI before the event, canopy disturbance, landslides (10th and 90th percentile)",NDVI,0.801832,0.5835368,0.868133
+vegetation recovery,2018-2025,"median NDVI before the event, revegetated scar, landslides (10th and 90th percentile)",NDVI,0.768555,0.49853420000000004,0.8607838
+vegetation recovery,2018-2025,"median NDVI before the event, bare scar, landslides (10th and 90th percentile)",NDVI,0.686572,0.30208760000000007,0.841643
+renewed failure,2018-2025,"revegetated scar, new landslides",count,760,,
+renewed failure,2018-2025,"revegetated scar, new landslides that overlap earlier failed ground",%,81.4474,75.03802811575295,86.15868020728853
+renewed failure,2018-2025,"revegetated scar, no overlap",%,18.5526,13.74510696845206,25.097252672629555
+renewed failure,2018-2025,"revegetated scar, less than half on earlier failed ground",%,55.1316,51.394743784723296,60.28938740779207
+renewed failure,2018-2025,"revegetated scar, half or more on earlier failed ground",%,26.3158,19.598306785806788,32.24219079335637
+renewed failure,2018-2025,"revegetated scar, 10 to 90% on earlier failed ground",%,59.4737,49.68341514792455,67.24736558788986
+renewed failure,2018-2025,"revegetated scar, share of the new landslide area outside earlier failed ground",%,60.7174,,
+renewed failure,2018-2025,"revegetated scar, share of the new landslide area outside earlier failed ground, without the largest landslide",%,63.0148,,
+renewed failure,2018-2025,"revegetated scar, new landslides with a direction (less than half on earlier failed ground)",count,560,,
+renewed failure,2018-2025,"revegetated scar, new ground upslope, by number",%,48.0357,41.860006119951045,51.57590273216618
+renewed failure,2018-2025,"revegetated scar, new ground sideways, by number",%,39.2857,35.258973890577906,44.75444823228732
+renewed failure,2018-2025,"revegetated scar, new ground downslope, by number",%,12.6786,10.234551707516037,17.96461034765002
+renewed failure,2018-2025,"revegetated scar, new landslides with a direction and some overlap",count,419,,
+renewed failure,2018-2025,"revegetated scar, new ground upslope, by number, some overlap",%,49.642,42.38683127572017,53.50508424378043
+renewed failure,2018-2025,"revegetated scar, new ground sideways, by number, some overlap",%,37.2315,33.48789748457522,42.43817308596689
+renewed failure,2018-2025,"revegetated scar, new ground downslope, by number, some overlap",%,13.1265,10.466628358306048,18.431581143095535
+renewed failure,2018-2025,"revegetated scar, new ground upslope, by area",%,45.705,,
+renewed failure,2018-2025,"revegetated scar, new ground sideways, by area",%,38.4913,,
+renewed failure,2018-2025,"revegetated scar, new ground downslope, by area",%,15.8037,,
+renewed failure,2018-2025,"revegetated scar, new ground downslope, by area, without the largest landslide",%,15.8037,,
+renewed failure,2018-2025,"bare scar, new landslides",count,1400,,
+renewed failure,2018-2025,"bare scar, new landslides that overlap earlier failed ground",%,88.5,83.50933631273438,91.75418235714102
+renewed failure,2018-2025,"bare scar, no overlap",%,11.5,8.154657612558326,16.440725208552635
+renewed failure,2018-2025,"bare scar, less than half on earlier failed ground",%,66.6429,63.17647330816002,71.86165474684361
+renewed failure,2018-2025,"bare scar, half or more on earlier failed ground",%,21.8571,15.28455336444685,26.505357529875116
+renewed failure,2018-2025,"bare scar, 10 to 90% on earlier failed ground",%,55.5714,48.607622884380405,60.652228561584366
+renewed failure,2018-2025,"bare scar, share of the new landslide area outside earlier failed ground",%,68.4768,,
+renewed failure,2018-2025,"bare scar, share of the new landslide area outside earlier failed ground, without the largest landslide",%,66.0933,,
+renewed failure,2018-2025,"bare scar, new landslides with a direction (less than half on earlier failed ground)",count,1094,,
+renewed failure,2018-2025,"bare scar, new ground upslope, by number",%,44.3327,38.14866760168303,50.520044855620974
+renewed failure,2018-2025,"bare scar, new ground sideways, by number",%,42.5046,37.912345209416344,46.35942053871429
+renewed failure,2018-2025,"bare scar, new ground downslope, by number",%,13.1627,10.484586090274066,17.307885906040266
+renewed failure,2018-2025,"bare scar, new landslides with a direction and some overlap",count,933,,
+renewed failure,2018-2025,"bare scar, new ground upslope, by number, some overlap",%,44.6945,38.18523801034052,51.46350152311246
+renewed failure,2018-2025,"bare scar, new ground sideways, by number, some overlap",%,41.4791,35.99047123208059,45.86238192784795
+renewed failure,2018-2025,"bare scar, new ground downslope, by number, some overlap",%,13.8264,10.789107799417078,18.170861894594896
+renewed failure,2018-2025,"bare scar, new ground upslope, by area",%,23.1358,,
+renewed failure,2018-2025,"bare scar, new ground sideways, by area",%,19.6323,,
+renewed failure,2018-2025,"bare scar, new ground downslope, by area",%,57.232,,
+renewed failure,2018-2025,"bare scar, new ground downslope, by area, without the largest landslide",%,16.9657,,
+renewed failure,2009-2017,"inventory scar, new landslides",count,1173,,
+renewed failure,2009-2017,"inventory scar, new landslides that overlap earlier failed ground",%,92.2421,88.6341420130697,95.93215737738664
+renewed failure,2009-2017,"inventory scar, no overlap",%,7.75789,3.946616745890842,11.317195044815723
+renewed failure,2009-2017,"inventory scar, less than half on earlier failed ground",%,43.052,35.28660397628434,51.01413218171517
+renewed failure,2009-2017,"inventory scar, half or more on earlier failed ground",%,49.1901,44.483190122954355,54.41908919672479
+renewed failure,2009-2017,"inventory scar, 10 to 90% on earlier failed ground",%,78.5166,71.65565385707605,85.53263097595429
+renewed failure,2009-2017,"inventory scar, share of the new landslide area outside earlier failed ground",%,51.5279,,
+renewed failure,2009-2017,"inventory scar, share of the new landslide area outside earlier failed ground, without the largest landslide",%,51.383,,
+renewed failure,2009-2017,"inventory scar, new landslides with a direction (less than half on earlier failed ground)",count,596,,
+renewed failure,2009-2017,"inventory scar, new ground upslope, by number",%,36.4094,31.16872554901182,42.52549962292609
+renewed failure,2009-2017,"inventory scar, new ground sideways, by number",%,47.651,44.91502703685191,51.546391752577314
+renewed failure,2009-2017,"inventory scar, new ground downslope, by number",%,15.9396,8.952508988346144,20.988325281803537
+renewed failure,2009-2017,"inventory scar, new landslides with a direction and some overlap",count,505,,
+renewed failure,2009-2017,"inventory scar, new ground upslope, by number, some overlap",%,37.4257,31.129808066499585,45.88268217734855
+renewed failure,2009-2017,"inventory scar, new ground sideways, by number, some overlap",%,45.7426,42.011613199954006,50.53778050490884
+renewed failure,2009-2017,"inventory scar, new ground downslope, by number, some overlap",%,16.8317,9.090909090909092,21.660800240673886
+renewed failure,2009-2017,"inventory scar, new ground upslope, by area",%,33.1586,,
+renewed failure,2009-2017,"inventory scar, new ground sideways, by area",%,44.4156,,
+renewed failure,2009-2017,"inventory scar, new ground downslope, by area",%,22.4258,,
+renewed failure,2009-2017,"inventory scar, new ground downslope, by area, without the largest landslide",%,18.3968,,
+renewed failure,2018-2025,"median landslide area, revegetated scar",ha,0.309242,,
+renewed failure,2018-2025,"median landslide area, bare scar",ha,0.324453,,
+renewed failure,2018-2025,"median landslide area, revegetated and bare scars",ha,0.320214,,
+renewed failure,2018-2025,"median landslide area, canopy disturbance",ha,0.233394,,
+renewed failure,2018-2025,"median landslide area, no recorded disturbance",ha,0.194242,,
+renewed failure,2018-2025,"median landslide area, scars against no recorded disturbance",ratio,1.64853,1.386901062724351,1.8503732000942734
+renewed failure,2009-2017,"median landslide area, inventory scar",ha,0.8096,,
+renewed failure,2009-2017,"median landslide area, no recorded disturbance",ha,0.5928,,
+renewed failure,2009-2017,"median landslide area, scars against no recorded disturbance",ratio,1.36572,1.2860059501329641,2.11113074204947
+renewed failure,2018-2025,landslides after a canopy loss of 2016-2019 outside the scars,count,105,,
+renewed failure,2018-2025,"of these, new landslide overlaps bare ground of an earlier annual map",%,59.0476,41.53846153846154,78.26637314254262
+renewed failure,2018-2025,"no recorded disturbance, new landslide overlaps bare ground of an earlier annual map",%,9.8242,6.738204353801256,12.568567185335294
+renewed failure,2018-2025,"canopy disturbance, new landslide overlaps bare ground of an earlier annual map",%,26.6471,,
+renewed failure,2018-2025,"canopy disturbance, landslides at points once mapped as bare",count,91,,
+renewed failure,2018-2025,"canopy disturbance, rows of random points once mapped as bare",count,37,,
+renewed failure,2018-2025,"canopy disturbance, points once mapped as bare left out",odds ratio,2.14272,1.7855967589520518,2.4796074756057074
+prediction of the other period,2018-2025,events of the training period,count,89,,
+prediction of the other period,2018-2025,events of the test period,count,39,,
+prediction of the other period,2018-2025,"area under the curve, terrain",AUC,0.674806,0.6528769209979385,0.7308444975186894
+prediction of the other period,2018-2025,"area under the curve, terrain and inventory scars",AUC,0.724983,0.7090752303693689,0.7562125012365232
+prediction of the other period,2018-2025,"area under the curve, terrain, inventory scars and canopy disturbance",AUC,0.741491,0.7241993620695963,0.7662014092772707
+prediction of the other period,2018-2025,"area under the curve, terrain and canopy loss detected by Landsat at any place",AUC,0.715976,0.69441846686576,0.7520279983435799
+prediction of the other period,2018-2025,"gain in the area under the curve, inventory scars and canopy disturbance",AUC,0.0666854,0.026525993485509526,0.08291115675650314
+prediction of the other period,2018-2025,"gain in the area under the curve, canopy loss detected by Landsat at any place",AUC,0.0411707,0.01688110463952002,0.054031046113090196
+prediction of the other period,2018-2025,"gain in the area under the curve, canopy disturbance beyond terrain and inventory scars",AUC,0.0165077,0.0055267371284351465,0.022695029549921208
+prediction of the other period,2018-2025,gain with Landsat canopy loss as a share of the gain with both records,%,61.7387,51.258757281471844,69.11549989539132
+prediction of the other period,2018-2025,events with a higher area under the curve with both records,count,31,,
+prediction of the other period,2018-2025,events with at least 10 landslides,count,22,,
+prediction of the other period,2018-2025,"of these, with a higher area under the curve with both records",count,22,,
+prediction of the other period,2018-2025,"gain in the area under the curve, both records, mean of the events with at least 10 landslides",AUC,0.0434577,0.030837639649883744,0.05765976829182866
+prediction of the other period,2018-2025,"gain in the area under the curve, both records, without the largest test event",AUC,0.0530104,,
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, terrain",%,28.7256,25.753092094543547,33.2796602529115
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, terrain and canopy loss detected by Landsat at any place",%,33.8092,30.72040534246219,37.431973568329425
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, terrain and inventory scars",%,37.0299,31.387775189101387,40.9360038809626
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, terrain, inventory scars and canopy disturbance",%,37.3259,32.17606971473118,41.3422262435838
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, both records against terrain",percentage points,8.60028,3.6243750076663495,11.82907074156864
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, Landsat canopy loss against terrain",percentage points,5.08357,2.2858384881759224,7.437236335541416
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, inventory scars against terrain",percentage points,8.30432,3.277439718400402,11.405402131722191
+prediction of the other period,2018-2025,"landslides in the 10% of the forest area with the highest susceptibility, canopy disturbance beyond terrain and inventory scars",percentage points,0.295961,-1.3279922317035988,1.820949991807426
+prediction of the other period,2018-2025,"gain in the area under the curve, both records, canopy loss of 0.15 or more",AUC,0.0619276,,
+prediction of the other period,2018-2025,"gain in the area under the curve, Landsat canopy loss of 0.15 or more",AUC,0.0303122,,
+prediction of the other period,2018-2025,"gain in the area under the curve, both records, canopy loss of 0.20 or more",AUC,0.0564353,,
+prediction of the other period,2018-2025,"gain in the area under the curve, Landsat canopy loss of 0.20 or more",AUC,0.0195642,,
+prediction of the other period,2018-2025,"gain in the area under the curve, both records, training without the events of 2009",AUC,0.0682383,,
+prediction of the other period,2018-2025,"gain in the area under the curve, both records, random forest",AUC,0.0659422,,
+prediction of the other period,2018-2025,landslides with a canopy loss detected by Landsat,%,29.2131,,
+prediction of the other period,2018-2025,"landslides with a canopy loss, share on or within 50 m of an inventory scar",%,49.3445,,
+prediction of the other period,2018-2025,random points with a canopy loss detected by Landsat,%,11.1265,,
+prediction of the other period,2018-2025,"random points with a canopy loss, share on or within 50 m of an inventory scar",%,26.1828,,
+prediction of the other period,2009-2017,events of the training period,count,39,,
+prediction of the other period,2009-2017,events of the test period,count,89,,
+prediction of the other period,2009-2017,"area under the curve, terrain",AUC,0.718373,0.6880542387917761,0.7826893194189922
+prediction of the other period,2009-2017,"area under the curve, terrain and inventory scars",AUC,0.728398,0.6916344057404159,0.8061831324156625
+prediction of the other period,2009-2017,"area under the curve, terrain, inventory scars and canopy disturbance",AUC,0.736301,0.7012092659630447,0.8196831940623444
+prediction of the other period,2009-2017,"area under the curve, terrain and canopy loss detected by Landsat at any place",AUC,0.729893,0.6979416428386808,0.8129857447861676
+prediction of the other period,2009-2017,"gain in the area under the curve, inventory scars and canopy disturbance",AUC,0.0179286,0.008086842140220324,0.05420262405499701
+prediction of the other period,2009-2017,"gain in the area under the curve, canopy loss detected by Landsat at any place",AUC,0.0115201,0.003027971178753744,0.04334159111897514
+prediction of the other period,2009-2017,"gain in the area under the curve, canopy disturbance beyond terrain and inventory scars",AUC,0.00790364,0.0030634845999219784,0.028250645567777077
+prediction of the other period,2009-2017,gain with Landsat canopy loss as a share of the gain with both records,%,64.2552,31.41625736995548,93.34300205357356
+prediction of the other period,2009-2017,events with a higher area under the curve with both records,count,68,,
+prediction of the other period,2009-2017,events with at least 10 landslides,count,43,,
+prediction of the other period,2009-2017,"of these, with a higher area under the curve with both records",count,40,,
+prediction of the other period,2009-2017,"gain in the area under the curve, both records, mean of the events with at least 10 landslides",AUC,0.0534758,0.04105638847146885,0.06666488079356303
+prediction of the other period,2009-2017,"gain in the area under the curve, both records, without the largest test event",AUC,0.0381288,,
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, terrain",%,31.7918,27.474492240420933,38.86380685293541
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, terrain and canopy loss detected by Landsat at any place",%,37.1623,31.31207955804083,45.76343455779751
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, terrain and inventory scars",%,36.3667,31.7017998201536,44.13831037979108
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, terrain, inventory scars and canopy disturbance",%,38.8198,33.716304519702746,47.79155821667972
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, both records against terrain",percentage points,7.02801,5.107153816457639,12.111158016994946
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, Landsat canopy loss against terrain",percentage points,5.37046,3.020004592794869,9.970646633593441
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, inventory scars against terrain",percentage points,4.57484,3.155883687768601,6.923093512439112
+prediction of the other period,2009-2017,"landslides in the 10% of the forest area with the highest susceptibility, canopy disturbance beyond terrain and inventory scars",percentage points,2.45317,1.2222871618630267,5.886892706353713
+prediction of the other period,2009-2017,"gain in the area under the curve, both records, canopy loss of 0.15 or more",AUC,0.018724,,
+prediction of the other period,2009-2017,"gain in the area under the curve, Landsat canopy loss of 0.15 or more",AUC,0.0132835,,
+prediction of the other period,2009-2017,"gain in the area under the curve, both records, canopy loss of 0.20 or more",AUC,0.016119,,
+prediction of the other period,2009-2017,"gain in the area under the curve, Landsat canopy loss of 0.20 or more",AUC,0.0104364,,
+prediction of the other period,2009-2017,"gain in the area under the curve, both records, random forest",AUC,0.0151386,,
+prediction of the other period,2009-2017,landslides with a canopy loss detected by Landsat,%,30.1011,,
+prediction of the other period,2009-2017,"landslides with a canopy loss, share on or within 50 m of an inventory scar",%,34.8568,,
+prediction of the other period,2009-2017,random points with a canopy loss detected by Landsat,%,12.1905,,
+prediction of the other period,2009-2017,"random points with a canopy loss, share on or within 50 m of an inventory scar",%,16.6998,,
+statutory areas,2018-2025,"landslide geologically sensitive areas, share of the landslides",%,39.711,32.439324565117445,44.98638574973845
+statutory areas,2018-2025,"landslide geologically sensitive areas, share of the random points",%,14.4858,12.791915090196808,16.06745780662641
+statutory areas,2018-2025,"legacy sites, share of the landslides",%,49.4951,41.30694010006708,55.206558447250785
+statutory areas,2018-2025,"legacy sites, share of the random points",%,17.8273,16.23620086672788,19.21279508400374
+statutory areas,2018-2025,"sensitive areas and legacy sites together, share of the landslides",%,61.6643,53.52420027109455,67.6154995622513
+statutory areas,2018-2025,"sensitive areas and legacy sites together, share of the random points",%,25.8755,23.367442493033586,28.067574246828013
+statutory areas,2018-2025,"added to the sensitive areas by the legacy sites, landslides",percentage points,21.9533,19.390022539600142,25.17398776676989
+statutory areas,2018-2025,"added to the sensitive areas by the legacy sites, random points",percentage points,11.3897,10.418899575146874,12.154951544374358
+statutory areas,2018-2025,legacy sites outside the sensitive areas,odds ratio,3.71163,2.8179570576195356,4.815288674840309
+statutory areas,2018-2025,legacy sites inside the sensitive areas,odds ratio,3.23221,2.2173455611785435,4.083135030776267
+statutory areas,2009-2017,"shared definitions, legacy sites outside the sensitive areas",odds ratio,2.94126,2.320998429502976,4.354529692620064
+statutory areas,2018-2025,landslides on legacy sites,count,2843,,
+statutory areas,2018-2025,landslides on legacy sites outside the sensitive areas,count,1261,,
+statutory areas,2018-2025,"landslides on legacy sites, share outside the sensitive areas",%,44.3546,,
+statutory areas,2018-2025,"landslides on legacy sites outside the sensitive areas, within 50 m of a scar recorded before the announcement",%,30.9278,,
+statutory areas,2018-2025,"landslides on legacy sites outside the sensitive areas, canopy disturbance",%,26.9627,,
+statutory areas,2018-2025,"landslides on legacy sites outside the sensitive areas, bare ground that is not in the inventory",%,21.0944,,
+statutory areas,2018-2025,"landslides on legacy sites outside the sensitive areas, scar first recorded after the announcement",%,18.4774,,
+statutory areas,2018-2025,"landslides on legacy sites outside the sensitive areas, inside a scar recorded before the announcement",%,2.53767,,
+statutory areas,2018-2025,events with a cutoff date after 26 December 2022,count,18,,
+statutory areas,2018-2025,counties with the area changed in 2021-2022,count,3,,
+statutory areas,2018-2025,"area changed in 2021-2022, landslides on legacy sites, share outside",%,27.451,22.92960456475584,32.86283078836454
+statutory areas,2018-2025,"area changed in 2021-2022, landslides, share inside",%,60.2273,49.42441126997477,67.17843420870433
+statutory areas,2018-2025,"area changed in 2021-2022, random points, share inside",%,23.2614,21.386180756134248,24.22219862515808
+statutory areas,2018-2025,"area changed in 2021-2022, Chiayi County, landslides on legacy sites, share outside",%,21.1538,,
+statutory areas,2018-2025,"area changed in 2021-2022, Kaohsiung City, landslides on legacy sites, share outside",%,29.5218,,
+statutory areas,2018-2025,"area changed in 2021-2022, share of Typhoon Gaemi and the heavy rain of 28 July 2025 in the landslides on legacy sites",%,90.1961,,
+statutory areas,2018-2025,counties with the area unchanged since 2014-2016,count,11,,
+statutory areas,2018-2025,"area unchanged since 2014-2016, landslides on legacy sites, share outside",%,50.1256,45.76146264246384,57.302115855678046
+statutory areas,2018-2025,"area unchanged since 2014-2016, landslides, share inside",%,34.0265,28.604083859602913,38.17680583429264
+statutory areas,2018-2025,"area unchanged since 2014-2016, random points, share inside",%,12.2584,10.95182198994796,13.51855282843969
+statutory areas,2018-2025,"area unchanged since 2014-2016, Hualien County, landslides on legacy sites, share outside",%,51.3158,,
+statutory areas,2018-2025,"area unchanged since 2014-2016, Nantou County, landslides on legacy sites, share outside",%,41.5929,,
+statutory areas,2018-2025,"area unchanged since 2014-2016, Pingtung County, landslides on legacy sites, share outside",%,52.1739,,
+statutory areas,2018-2025,"area unchanged since 2014-2016, Taitung County, landslides on legacy sites, share outside",%,58.1181,,
+statutory areas,2018-2025,"area unchanged since 2014-2016, Yilan County, landslides on legacy sites, share outside",%,45.1064,,
+statutory areas,2018-2025,"area unchanged since 2014-2016, share of Typhoon Gaemi and the heavy rain of 28 July 2025 in the landslides on legacy sites",%,33.5008,,
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 20 degrees, all sites",odds ratio,0.491679,0.3050032608285499,0.8595154134286646
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 30 degrees, all sites",odds ratio,0.670535,0.4009465414685274,0.9010820373034529
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 40 degrees, all sites",odds ratio,0.914451,0.42956269797428026,1.1911616828726719
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 20 degrees, legacy sites left out in broadleaf forest",odds ratio,0.944889,0.5517445132084527,1.6341936898279725
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 30 degrees, legacy sites left out in broadleaf forest",odds ratio,1.19664,0.6574145309727414,1.6658706014848013
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 40 degrees, legacy sites left out in broadleaf forest",odds ratio,1.51547,0.5761065930983008,2.0057645065991117
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 20 degrees, legacy sites left out in both",odds ratio,0.725771,0.3779959178890677,1.5599641922399272
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 30 degrees, legacy sites left out in both",odds ratio,0.866944,0.5117336104736765,1.4199031068265657
+forest types and stand origin,2018-2025,"bamboo against broadleaf forest at a slope of 40 degrees, legacy sites left out in both",odds ratio,1.03558,0.5647840064503906,1.5857574138916912
+forest types and stand origin,2018-2025,"all legacy sites, change of the odds ratio per quintile of susceptibility from terrain and rainfall",factor,0.801475,0.6980688103081746,0.9138282272888689
+forest types and stand origin,2018-2025,no recorded disturbance in the highest quintile against legacy sites in the middle quintile,odds ratio,0.727832,0.5494553828484205,1.1591099000239848
+forest types and stand origin,2018-2025,"no recorded disturbance in the highest quintile against legacy sites in the middle quintile, slopes up to 39.5 degrees",odds ratio,0.465841,0.3201225075242182,0.8096867830762934
+forest types and stand origin,2018-2025,"legacy sites, share of the random points, primary forest",%,16.8648,,
+forest types and stand origin,2018-2025,"legacy sites, share of the random points, modified natural forest",%,21.0454,,
+forest types and stand origin,2018-2025,"legacy sites, share of the random points, plantations",%,16.4574,,
+forest types and stand origin,2018-2025,"odds ratio of legacy sites, modified natural forest against primary forest",factor,0.802694,0.6204618408307725,1.0616909769081444
+forest types and stand origin,2018-2025,"odds ratio of legacy sites, plantations against primary forest",factor,0.830645,0.47601251947257606,1.311170309138447
+forest types and stand origin,2018-2025,"odds ratio of legacy sites, modified natural forest against primary forest, slopes up to 39.5 degrees",factor,0.661666,0.562714816339817,0.8318723040629011
+forest types and stand origin,2018-2025,"odds ratio of legacy sites, plantations against primary forest, slopes up to 39.5 degrees",factor,0.855992,0.4614990516730107,1.7192161420938514
+forest types and stand origin,2018-2025,"plantations against primary forest at a slope of 20 degrees, all sites",odds ratio,0.681097,0.2763507291657505,0.9933330838697184
+forest types and stand origin,2018-2025,"plantations against primary forest at a slope of 20 degrees, no recorded disturbance",odds ratio,0.681702,0.21407089361065298,1.2607363082840444
