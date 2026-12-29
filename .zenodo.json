@@ -1,0 +1,31 @@
+{
+  "title": "Landslide and canopy disturbance history of forest slopes in Taiwan",
+  "upload_type": "dataset",
+  "description": "<p>History of forest slopes in Taiwan before 139 typhoons and heavy-rain events of 2009-2025, at 13,487 landslides triggered by these events and at random points in the forest of the same affected areas. For every point the tables give the landslides mapped there before the event, the ground that was still bare, the canopy loss detected in the Landsat series since 1988, the terrain, the forest type and canopy height, the rainfall of the event, and the position relative to the landslide geologically sensitive areas. Further tables describe the shape of the new landslides relative to earlier failed ground and the recovery of the vegetation index after a failure. The code rebuilds the site classes from the dated records and recomputes the estimates in the results folder.</p><p>The tables are derived from open government data of Taiwan (event-based landslide inventories and annual landslide maps of the Agency of Rural Development and Soil and Water Conservation, forest types of the fourth national forest resource inventory of the Forestry and Nature Conservation Agency, 20 m digital terrain model of the Ministry of the Interior, landslide geologically sensitive areas of the Geological Survey and Mining Management Agency, county boundaries of the National Land Surveying and Mapping Center), used under the Open Government Data License, version 1.0 (https://data.gov.tw/license), and from Landsat, Copernicus Sentinel-2, GPM IMERG and the global canopy height maps of Meta and the World Resources Institute (CC BY 4.0). The README lists every source with its provider, address and licence.</p>",
+  "creators": [
+    {
+      "name": "Hsu, Yu-Chun",
+      "affiliation": "Department of Forestry, National Chung Hsing University, Taichung, Taiwan",
+      "orcid": "0000-0002-6616-6906"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "landslide",
+    "multi-temporal landslide inventory",
+    "canopy disturbance",
+    "vegetation recovery",
+    "LandTrendr",
+    "broadleaf forest",
+    "Taiwan"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22702156",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}
