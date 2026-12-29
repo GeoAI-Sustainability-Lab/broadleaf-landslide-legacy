@@ -1,23 +1,20 @@
 cff-version: 1.2.0
-message: "If you use these data or this code, please cite them as below."
-title: "Landslide and disturbance legacies in the broadleaf forests of Taiwan: data, code and verification chain"
-version: 1.4.0
-date-released: 2026-12-07
-license: MIT
-repository-code: "https://github.com/GeoAI-Sustainability-Lab/broadleaf-landslide-legacy"
+message: "If you use these data, please cite them as below."
+title: "Landslide and canopy disturbance history of forest slopes in Taiwan"
+type: dataset
 authors:
   - family-names: Hsu
     given-names: Yu-Chun
     affiliation: "Department of Forestry, National Chung Hsing University, Taichung, Taiwan"
     orcid: "https://orcid.org/0000-0002-6616-6906"
+doi: 10.5281/zenodo.24031140
+license: MIT
+repository-code: "https://github.com/GeoAI-Sustainability-Lab/broadleaf-landslide-legacy"
 keywords:
   - landslide
-  - legacy
-  - broadleaf forest
-  - case-control
+  - multi-temporal landslide inventory
+  - canopy disturbance
+  - vegetation recovery
   - LandTrendr
+  - broadleaf forest
   - Taiwan
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.24031140
-    description: "Concept DOI of all versions on Zenodo"
